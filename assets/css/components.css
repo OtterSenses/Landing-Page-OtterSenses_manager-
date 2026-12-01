@@ -251,3 +251,43 @@
   .document-content { border: 0 !important; padding: 0 !important; }
 }
 #resumo-titulo + ol { columns: 1; }
+
+/* botão "topo" mais alto, sem cobrir a legenda da foto */
+.back-top-btn { bottom: 5rem; }
+.device-figure figcaption { padding-right: 4rem; }
+
+/* áreas de toque de pelo menos 44px */
+.navbar-nav .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+.navbar-toggler { min-width: 44px; min-height: 44px; }
+.footer ul li { margin-bottom: 0; }
+.footer ul a, .footer ul span { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.contact-form .form-check { display: flex; align-items: flex-start; flex-wrap: wrap; padding-left: 0; }
+.contact-form .form-check-input { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; margin: .6rem .6rem 0 0; }
+.contact-form .form-check-label { flex: 1; min-height: 44px; padding: .6rem 0; cursor: pointer; }
+.contact-form .form-check .invalid-feedback { flex-basis: 100%; }
+
+/* espaço reservado para o vídeo */
+.video-box {
+  aspect-ratio: 16 / 9; max-width: 860px; margin: 0 auto;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem;
+  border-radius: var(--os-radius); color: #E3EDF3; text-align: center; padding: 1rem;
+  background: radial-gradient(500px 260px at 50% 40%, rgba(20,184,166,.28), transparent 70%), var(--os-navy);
+}
+.video-box i { font-size: 3.5rem; color: #5EEAD4; line-height: 1; }
+
+/* quem somos: equipe */
+.team-avatar {
+  width: 72px; height: 72px; margin: 0 auto 1rem; border-radius: 50%;
+  display: grid; place-items: center; font-size: 2rem;
+  color: var(--os-teal-dark); background: rgba(20,184,166,.12);
+}
+
+/* impressão e PDF do termo */
+@page { margin: 18mm 16mm; }
+@media print {
+  .section-head { display: none; }
+  .container { max-width: none; padding: 0; }
+  .document-content h2, .document-content h3 { break-after: avoid; }
+  .document-content li, .document-content dd { break-inside: avoid; }
+  .document-content a { color: inherit; text-decoration: none; }
+}
