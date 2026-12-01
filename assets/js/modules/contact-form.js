@@ -1,4 +1,4 @@
-/** Formulário de contato: validação por campo, máscara de telefone, contador e botões de plano. */
+/** Formulário de contato: validação por campo, contador e botões de plano. */
 
 /**
  * Ponto de integração com o back-end.
@@ -12,12 +12,12 @@ async function submitContact(_data) {
 
 const onlyDigits = (value) => value.replace(/\D/g, "");
 
-function formatPhone(value) {
-  const d = onlyDigits(value).slice(0, 11);
-  if (d.length <= 2) return d.length ? `(${d}` : "";
-  if (d.length <= 6) return `(${d.slice(0, 2)}) ${d.slice(2)}`;
-  if (d.length <= 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
-  return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+/** Aceita um e-mail ou um telefone com DDD (10 ou 11 dígitos). */
+function isEmailOrPhone(value) {
+  const text = value.trim();
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text)) return true;
+  const digits = onlyDigits(text);
+  return /^[\d\s()+-]+$/.test(text) && digits.length >= 10 && digits.length <= 13;
 }
 
 export function initContactForm() {
@@ -28,14 +28,13 @@ export function initContactForm() {
   const submit = form.querySelector('[type="submit"]');
   const spinner = submit.querySelector(".spinner-border");
   const label = submit.querySelector("[data-label]");
-  const phone = form.elements.telefone;
+  const reply = form.elements.retorno;
   const message = form.elements.mensagem;
   const counter = form.querySelector("[data-counter]");
 
   const validateField = (field) => {
-    if (field === phone) {
-      const digits = onlyDigits(phone.value);
-      phone.setCustomValidity(digits && digits.length < 10 ? "Telefone incompleto" : "");
+    if (field === reply) {
+      reply.setCustomValidity(!reply.value || isEmailOrPhone(reply.value) ? "" : "Contato inválido");
     }
     const valid = field.checkValidity();
     const hasValue = field.type === "checkbox" ? field.checked : field.value.trim() !== "";
@@ -55,18 +54,17 @@ export function initContactForm() {
     field.addEventListener("change", live);
   });
 
-  phone.addEventListener("input", () => { phone.value = formatPhone(phone.value); });
   message.addEventListener("input", () => { counter.textContent = String(message.value.length); });
 
-  // Botões dos planos pré-selecionam o plano no formulário.
-  const planSelect = form.elements.plano;
+  // O plano vem do botão "Quero este plano": campo oculto + aviso visível.
+  const planField = form.elements.plano;
+  const planNote = document.getElementById("planoSelecionado");
+  const setPlan = (plan) => {
+    planField.value = plan;
+    planNote.textContent = plan ? `Plano selecionado: ${plan}` : "";
+  };
   document.querySelectorAll("[data-plan]").forEach((button) => {
-    button.addEventListener("click", () => {
-      planSelect.value = button.dataset.plan;
-      planSelect.classList.remove("highlight-pulse");
-      void planSelect.offsetWidth; // reinicia a animação
-      planSelect.classList.add("highlight-pulse");
-    });
+    button.addEventListener("click", () => setPlan(button.dataset.plan));
   });
 
   const setStatus = (text, kind) => {
@@ -103,8 +101,9 @@ export function initContactForm() {
         field.classList.remove("is-valid", "is-invalid");
         field.removeAttribute("aria-invalid");
       });
+      setPlan("");
       counter.textContent = "0";
-      setStatus("Solicitação enviada com sucesso.", "success");
+      setStatus("Protótipo: o formulário foi validado, mas nada foi enviado.", "info");
     } catch {
       setStatus("Não foi possível enviar agora. Tente novamente em instantes.", "danger");
     } finally {

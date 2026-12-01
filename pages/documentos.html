@@ -48,10 +48,22 @@
         <p>Consulte as orientações de responsabilidade e os limites de uso do OtterSenses Manager.</p>
       </header>
 
-      <nav class="mb-4" aria-label="Documentos disponíveis">
+      <nav class="d-flex flex-wrap gap-2 mb-4 no-print" aria-label="Ações do documento">
         <a class="btn btn-outline-primary" href="#termo-responsabilidade">Termo de Responsabilidade do Usuário</a>
-        <a class="btn btn-outline-primary mt-2" href="../docs/termo-responsabilidade-usuario.md" download>Baixar termo em Markdown (.md)</a>
+        <button type="button" class="btn btn-outline-primary" disabled>Baixar termo (PDF) · em breve</button>
+        <button type="button" class="btn btn-outline-primary" id="printDoc">Imprimir</button>
       </nav>
+
+      <section class="doc-toc mb-4" aria-labelledby="resumo-titulo">
+        <h2 id="resumo-titulo" class="h5">Em resumo</h2>
+        <ol class="mb-0">
+          <li>Linha de resumo 1.</li>
+          <li>Linha de resumo 2.</li>
+          <li>Linha de resumo 3.</li>
+          <li>Linha de resumo 4.</li>
+          <li>Linha de resumo 5.</li>
+        </ol>
+      </section>
 
       <nav class="doc-toc mb-4" aria-labelledby="toc-titulo">
         <strong id="toc-titulo">Neste documento</strong>

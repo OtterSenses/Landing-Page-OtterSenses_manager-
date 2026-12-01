@@ -33,8 +33,8 @@ dependências de execução.
 | Revelação animada | Entrada escalonada dos blocos; respeita `prefers-reduced-motion` | `reveal.js` |
 | Painel ilustrativo | Tanques com variação simulada; pausa fora da tela e em aba inativa | `tanks.js` |
 | Lightbox | Ampliação da imagem do dispositivo com `<dialog>` nativo | `lightbox.js` |
-| Formulário de contato | Validação por campo, máscara de telefone, contador e estado de envio | `contact-form.js` |
-| Seleção de plano | Botões dos planos pré-selecionam o campo do formulário | `contact-form.js` |
+| Formulário de contato | Validação por campo (e-mail ou WhatsApp), contador e envio simulado | `contact-form.js` |
+| Seleção de plano | O botão do plano preenche um campo oculto e exibe o plano escolhido | `contact-form.js` |
 | Página de documentos | Índice automático e barra de progresso de leitura | `docs-toc.js` |
 
 ## Estrutura do projeto
@@ -44,7 +44,8 @@ dependências de execução.
 ├── index.html                  # landing page
 ├── 404.html                    # página de erro do GitHub Pages
 ├── pages/
-│   └── documentos.html         # área de documentos
+│   ├── documentos.html         # área de documentos
+│   └── privacidade.html        # "Seus dados na OtterSenses" (estrutura)
 ├── docs/
 │   └── termo-responsabilidade-usuario.md
 ├── assets/

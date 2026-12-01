@@ -48,15 +48,12 @@
       </button>
       <div class="collapse navbar-collapse" id="menu">
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-          <li class="nav-item"><a class="nav-link" href="#solucao">Solução</a></li>
-          <li class="nav-item"><a class="nav-link" href="#recursos">Recursos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#como-funciona">Como funciona</a></li>
-          <li class="nav-item"><a class="nav-link" href="#dispositivo">Dispositivo</a></li>
-          <li class="nav-item"><a class="nav-link" href="#planos">Planos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#academy">Academy</a></li>
-          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
-          <li class="nav-item"><a class="nav-link" href="pages/documentos.html">Documentos</a></li>
-          <li class="nav-item ms-lg-2"><a class="btn btn-accent btn-sm px-3" href="#contato">Contato</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" href="#solucao">Problema</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" href="#como-funciona">Como funciona</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" href="#recursos">Recursos</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" href="#planos">Planos</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" href="#faq">FAQ</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-accent btn-sm px-3 text-nowrap" href="#contato">Contato</a></li>
         </ul>
       </div>
     </div>
@@ -76,8 +73,8 @@
             </h1>
             <p class="lead text-light-muted mt-3">Texto de apoio do título principal.</p>
             <div class="d-flex flex-wrap gap-3 mt-4">
-              <a href="#contato" class="btn btn-accent btn-lg px-4">Ação principal</a>
-              <a href="#como-funciona" class="btn btn-outline-light btn-lg px-4">Ação secundária</a>
+              <a href="#contato" class="btn btn-accent btn-lg px-4">Solicitar demonstração</a>
+              <a href="#como-funciona" class="btn btn-outline-light btn-lg px-4">Ver como funciona</a>
             </div>
             <ul class="hero-checks list-unstyled d-flex flex-wrap gap-4 mt-4 mb-0">
               <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Destaque 1</li>
@@ -92,7 +89,7 @@
               <div class="mock-top" aria-hidden="true">
                 <span class="dot bg-danger"></span><span class="dot bg-warning"></span><span class="dot bg-success"></span>
                 <span class="mock-title">Painel</span>
-                <span class="live"><span class="live-dot"></span> ao vivo</span>
+                <span class="live"><span class="live-dot"></span> Simulação</span>
               </div>
               <div class="mock-body" aria-hidden="true">
                 <div class="row g-3">
@@ -134,11 +131,11 @@
       </div>
     </header>
 
-    <!-- ============ SOLUÇÃO ============ -->
+    <!-- ============ PROBLEMA ============ -->
     <section id="solucao" class="section" aria-labelledby="t-solucao">
       <div class="container">
         <div class="section-head text-center" data-reveal>
-          <span class="eyebrow">Solução</span>
+          <span class="eyebrow">Problema</span>
           <h2 id="t-solucao">Título da seção</h2>
           <p>Texto de apoio da seção.</p>
         </div>
@@ -147,6 +144,7 @@
           <div class="col-md-6" data-reveal>
             <div class="compare-card compare-bad h-100">
               <h3><i class="bi bi-x-circle" aria-hidden="true"></i> Antes</h3>
+              <p class="compare-number">00%<small>Indicador de exemplo</small></p>
               <ul>
                 <li>Item 1</li>
                 <li>Item 2</li>
@@ -157,6 +155,7 @@
           <div class="col-md-6" data-reveal>
             <div class="compare-card compare-good h-100">
               <h3><i class="bi bi-check-circle" aria-hidden="true"></i> Depois</h3>
+              <p class="compare-number">00%<small>Indicador de exemplo</small></p>
               <ul>
                 <li>Item 1</li>
                 <li>Item 2</li>
@@ -168,15 +167,83 @@
       </div>
     </section>
 
-    <!-- ============ RECURSOS ============ -->
-    <section id="recursos" class="section section-alt" aria-labelledby="t-recursos">
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section id="como-funciona" class="section section-alt" aria-labelledby="t-como">
       <div class="container">
         <div class="section-head text-center" data-reveal>
-          <span class="eyebrow">Recursos</span>
+          <span class="eyebrow">Como funciona</span>
+          <h2 id="t-como">Título da seção</h2>
+        </div>
+
+        <div class="row g-4 mt-2 steps">
+          <div class="col-md-6 col-lg-3" data-reveal>
+            <div class="step">
+              <span class="step-num">1</span>
+              <i class="bi bi-cpu step-icon" aria-hidden="true"></i>
+              <h3>Etapa 1</h3>
+              <p>Descrição breve.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-reveal>
+            <div class="step">
+              <span class="step-num">2</span>
+              <i class="bi bi-cloud-arrow-up step-icon" aria-hidden="true"></i>
+              <h3>Etapa 2</h3>
+              <p>Descrição breve.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-reveal>
+            <div class="step">
+              <span class="step-num">3</span>
+              <i class="bi bi-display step-icon" aria-hidden="true"></i>
+              <h3>Etapa 3</h3>
+              <p>Descrição breve.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-reveal>
+            <div class="step">
+              <span class="step-num">4</span>
+              <i class="bi bi-person-gear step-icon" aria-hidden="true"></i>
+              <h3>Etapa 4</h3>
+              <p>Descrição breve.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DISPOSITIVO + RECURSOS ============ -->
+    <section id="recursos" class="section" aria-labelledby="t-recursos">
+      <div class="container">
+        <div class="section-head text-center" data-reveal>
+          <span class="eyebrow">Dispositivo e recursos</span>
           <h2 id="t-recursos">Título da seção</h2>
           <p>Texto de apoio da seção.</p>
         </div>
 
+        <div class="row align-items-center g-5 mt-0 mb-5">
+          <div class="col-lg-5" data-reveal>
+            <h3>Dispositivo</h3>
+            <p>Texto de apoio da seção.</p>
+            <ul class="list-unstyled contact-points mt-4">
+              <li><i class="bi bi-droplet-half" aria-hidden="true"></i> Característica 1</li>
+              <li><i class="bi bi-reception-4" aria-hidden="true"></i> Característica 2</li>
+              <li><i class="bi bi-lightning-charge" aria-hidden="true"></i> Característica 3</li>
+              <li><i class="bi bi-display" aria-hidden="true"></i> Característica 4</li>
+            </ul>
+          </div>
+          <div class="col-lg-7" data-reveal>
+            <figure class="device-figure mb-0">
+              <button type="button" class="zoomable" data-lightbox="assets/img/dispositivo-ottersenses.jpg"
+                      aria-label="Ampliar imagem do dispositivo">
+                <img src="assets/img/dispositivo-ottersenses.jpg"
+                     alt="Dispositivo OtterSenses com caixa estanque, display, antena, sensores, módulo de relé, bomba de aeração, painel solar e bateria"
+                     width="1024" height="1024" loading="lazy" class="img-fluid">
+              </button>
+              <figcaption class="mock-caption">Imagem ilustrativa. Clique para ampliar.</figcaption>
+            </figure>
+          </div>
+        </div>
         <div class="row g-4 mt-2">
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
@@ -224,125 +291,6 @@
       </div>
     </section>
 
-    <!-- ============ COMO FUNCIONA ============ -->
-    <section id="como-funciona" class="section" aria-labelledby="t-como">
-      <div class="container">
-        <div class="section-head text-center" data-reveal>
-          <span class="eyebrow">Como funciona</span>
-          <h2 id="t-como">Título da seção</h2>
-        </div>
-
-        <div class="row g-4 mt-2 steps">
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">1</span>
-              <i class="bi bi-cpu step-icon" aria-hidden="true"></i>
-              <h3>Etapa 1</h3>
-              <p>Descrição breve.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">2</span>
-              <i class="bi bi-cloud-arrow-up step-icon" aria-hidden="true"></i>
-              <h3>Etapa 2</h3>
-              <p>Descrição breve.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">3</span>
-              <i class="bi bi-display step-icon" aria-hidden="true"></i>
-              <h3>Etapa 3</h3>
-              <p>Descrição breve.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">4</span>
-              <i class="bi bi-person-gear step-icon" aria-hidden="true"></i>
-              <h3>Etapa 4</h3>
-              <p>Descrição breve.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ DISPOSITIVO ============ -->
-    <section id="dispositivo" class="section section-alt" aria-labelledby="t-dispositivo">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-5" data-reveal>
-            <span class="eyebrow">Dispositivo</span>
-            <h2 id="t-dispositivo">Título da seção</h2>
-            <p>Texto de apoio da seção.</p>
-            <ul class="list-unstyled contact-points mt-4">
-              <li><i class="bi bi-droplet-half" aria-hidden="true"></i> Característica 1</li>
-              <li><i class="bi bi-reception-4" aria-hidden="true"></i> Característica 2</li>
-              <li><i class="bi bi-lightning-charge" aria-hidden="true"></i> Característica 3</li>
-              <li><i class="bi bi-display" aria-hidden="true"></i> Característica 4</li>
-            </ul>
-          </div>
-          <div class="col-lg-7" data-reveal>
-            <figure class="device-figure mb-0">
-              <button type="button" class="zoomable" data-lightbox="assets/img/dispositivo-ottersenses.jpg"
-                      aria-label="Ampliar imagem do dispositivo">
-                <img src="assets/img/dispositivo-ottersenses.jpg"
-                     alt="Dispositivo OtterSenses com caixa estanque, display, antena, sensores, módulo de relé, bomba de aeração, painel solar e bateria"
-                     width="1024" height="1024" loading="lazy" class="img-fluid">
-              </button>
-              <figcaption class="mock-caption">Imagem ilustrativa. Clique para ampliar.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PAPÉIS ============ -->
-    <section id="perfis" class="section" aria-labelledby="t-perfis">
-      <div class="container">
-        <div class="section-head text-center" data-reveal>
-          <span class="eyebrow">Perfis</span>
-          <h2 id="t-perfis">Título da seção</h2>
-        </div>
-
-        <ul class="nav nav-pills justify-content-center role-tabs mt-2" role="tablist" aria-label="Perfis de usuário" data-reveal>
-          <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-admin" data-bs-toggle="pill" data-bs-target="#papel-admin" type="button" role="tab" aria-controls="papel-admin" aria-selected="true">Administrador</button></li>
-          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-gestor" data-bs-toggle="pill" data-bs-target="#papel-gestor" type="button" role="tab" aria-controls="papel-gestor" aria-selected="false" tabindex="-1">Gestor</button></li>
-          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-tecnico" data-bs-toggle="pill" data-bs-target="#papel-tecnico" type="button" role="tab" aria-controls="papel-tecnico" aria-selected="false" tabindex="-1">Técnico</button></li>
-          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-operador" data-bs-toggle="pill" data-bs-target="#papel-operador" type="button" role="tab" aria-controls="papel-operador" aria-selected="false" tabindex="-1">Operador</button></li>
-        </ul>
-
-        <div class="tab-content role-content mt-4" data-reveal>
-          <div class="tab-pane fade show active" id="papel-admin" role="tabpanel" aria-labelledby="tab-admin" tabindex="0">
-            <div class="row align-items-center g-4">
-              <div class="col-md-2 text-center"><i class="bi bi-person-badge role-icon" aria-hidden="true"></i></div>
-              <div class="col-md-10"><h3>Administrador</h3><p>Descrição do perfil.</p></div>
-            </div>
-          </div>
-          <div class="tab-pane fade" id="papel-gestor" role="tabpanel" aria-labelledby="tab-gestor" tabindex="0">
-            <div class="row align-items-center g-4">
-              <div class="col-md-2 text-center"><i class="bi bi-clipboard-data role-icon" aria-hidden="true"></i></div>
-              <div class="col-md-10"><h3>Gestor</h3><p>Descrição do perfil.</p></div>
-            </div>
-          </div>
-          <div class="tab-pane fade" id="papel-tecnico" role="tabpanel" aria-labelledby="tab-tecnico" tabindex="0">
-            <div class="row align-items-center g-4">
-              <div class="col-md-2 text-center"><i class="bi bi-wrench role-icon" aria-hidden="true"></i></div>
-              <div class="col-md-10"><h3>Técnico</h3><p>Descrição do perfil.</p></div>
-            </div>
-          </div>
-          <div class="tab-pane fade" id="papel-operador" role="tabpanel" aria-labelledby="tab-operador" tabindex="0">
-            <div class="row align-items-center g-4">
-              <div class="col-md-2 text-center"><i class="bi bi-person-workspace role-icon" aria-hidden="true"></i></div>
-              <div class="col-md-10"><h3>Operador</h3><p>Descrição do perfil.</p></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ PLANOS ============ -->
     <section id="planos" class="section section-alt" aria-labelledby="t-planos">
       <div class="container">
@@ -363,7 +311,7 @@
                 <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
                 <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
               </ul>
-              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Plano 1">Selecionar</a>
+              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Plano 1">Quero este plano</a>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
@@ -378,7 +326,7 @@
                 <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
                 <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
               </ul>
-              <a href="#contato" class="btn btn-accent w-100 mt-auto" data-plan="Plano 2">Selecionar</a>
+              <a href="#contato" class="btn btn-accent w-100 mt-auto" data-plan="Plano 2">Quero este plano</a>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
@@ -391,29 +339,7 @@
                 <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
                 <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
               </ul>
-              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Plano 3">Selecionar</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ ACADEMY ============ -->
-    <section id="academy" class="section academy" aria-labelledby="t-academy">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6" data-reveal>
-            <span class="eyebrow eyebrow-light">Academy</span>
-            <h2 id="t-academy" class="text-white">Título da seção</h2>
-            <p class="text-light-muted">Texto de apoio da seção.</p>
-            <a href="#contato" class="btn btn-accent mt-2">Ação</a>
-          </div>
-          <div class="col-lg-6" data-reveal>
-            <div class="row g-3">
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-play-circle" aria-hidden="true"></i> Item 1</div></div>
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-journal-check" aria-hidden="true"></i> Item 2</div></div>
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-people" aria-hidden="true"></i> Item 3</div></div>
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-laptop" aria-hidden="true"></i> Item 4</div></div>
+              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Plano 3">Quero este plano</a>
             </div>
           </div>
         </div>
@@ -481,29 +407,22 @@
           </div>
           <div class="col-lg-7" data-reveal>
             <form id="contactForm" class="contact-form" novalidate>
+              <p class="form-required">Campos com * são obrigatórios.</p>
+              <input type="hidden" id="plano" name="plano" value="">
+              <p class="plan-selected" id="planoSelecionado" role="status"></p>
               <div class="row g-3">
-                <div class="col-md-6">
-                  <label for="nome" class="form-label">Nome</label>
+                <div class="col-12">
+                  <label for="nome" class="form-label">Nome *</label>
                   <input type="text" class="form-control" id="nome" name="nome" autocomplete="name" required minlength="2">
                   <div class="invalid-feedback">Informe seu nome.</div>
                 </div>
-                <div class="col-md-6">
-                  <label for="empresa" class="form-label">Empresa</label>
-                  <input type="text" class="form-control" id="empresa" name="empresa" autocomplete="organization" required>
-                  <div class="invalid-feedback">Informe a empresa.</div>
+                <div class="col-md-7">
+                  <label for="retorno" class="form-label">E-mail ou WhatsApp *</label>
+                  <input type="text" class="form-control" id="retorno" name="retorno" required>
+                  <div class="invalid-feedback">Informe um e-mail válido ou um telefone com DDD.</div>
                 </div>
-                <div class="col-md-6">
-                  <label for="email" class="form-label">E-mail</label>
-                  <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
-                  <div class="invalid-feedback">Informe um e-mail válido.</div>
-                </div>
-                <div class="col-md-6">
-                  <label for="telefone" class="form-label">Telefone <span class="text-muted">(opcional)</span></label>
-                  <input type="tel" class="form-control" id="telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000">
-                  <div class="invalid-feedback">Informe um telefone com DDD.</div>
-                </div>
-                <div class="col-md-6">
-                  <label for="tanques" class="form-label">Quantidade de tanques</label>
+                <div class="col-md-5">
+                  <label for="tanques" class="form-label">Nº de tanques *</label>
                   <select class="form-select" id="tanques" name="tanques" required>
                     <option value="" selected disabled>Selecione</option>
                     <option>Até 5</option>
@@ -513,15 +432,6 @@
                   </select>
                   <div class="invalid-feedback">Selecione uma opção.</div>
                 </div>
-                <div class="col-md-6">
-                  <label for="plano" class="form-label">Plano de interesse</label>
-                  <select class="form-select" id="plano" name="plano">
-                    <option value="">Ainda não sei</option>
-                    <option>Plano 1</option>
-                    <option>Plano 2</option>
-                    <option>Plano 3</option>
-                  </select>
-                </div>
                 <div class="col-12">
                   <label for="mensagem" class="form-label">Mensagem <span class="text-muted">(opcional)</span></label>
                   <textarea class="form-control" id="mensagem" name="mensagem" rows="3" maxlength="500" aria-describedby="mensagem-contador"></textarea>
@@ -530,7 +440,7 @@
                 <div class="col-12">
                   <div class="form-check">
                     <input class="form-check-input" type="checkbox" id="lgpd" name="lgpd" required>
-                    <label class="form-check-label" for="lgpd">Concordo com o uso dos meus dados para contato.</label>
+                    <label class="form-check-label" for="lgpd">Li e concordo com o uso dos meus dados para contato, conforme a <a href="pages/privacidade.html">página de privacidade</a>. *</label>
                     <div class="invalid-feedback">É preciso concordar para enviar.</div>
                   </div>
                 </div>
@@ -547,6 +457,78 @@
         </div>
       </div>
     </section>
+
+    <!-- Em pausa nesta proposta: mantido no projeto, sem exibição -->
+    <template data-pausado>
+    <!-- ============ PAPÉIS ============ -->
+    <section id="perfis" class="section" aria-labelledby="t-perfis">
+      <div class="container">
+        <div class="section-head text-center" data-reveal>
+          <span class="eyebrow">Perfis</span>
+          <h2 id="t-perfis">Título da seção</h2>
+        </div>
+
+        <ul class="nav nav-pills justify-content-center role-tabs mt-2" role="tablist" aria-label="Perfis de usuário" data-reveal>
+          <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-admin" data-bs-toggle="pill" data-bs-target="#papel-admin" type="button" role="tab" aria-controls="papel-admin" aria-selected="true">Administrador</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-gestor" data-bs-toggle="pill" data-bs-target="#papel-gestor" type="button" role="tab" aria-controls="papel-gestor" aria-selected="false" tabindex="-1">Gestor</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-tecnico" data-bs-toggle="pill" data-bs-target="#papel-tecnico" type="button" role="tab" aria-controls="papel-tecnico" aria-selected="false" tabindex="-1">Técnico</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-operador" data-bs-toggle="pill" data-bs-target="#papel-operador" type="button" role="tab" aria-controls="papel-operador" aria-selected="false" tabindex="-1">Operador</button></li>
+        </ul>
+
+        <div class="tab-content role-content mt-4" data-reveal>
+          <div class="tab-pane fade show active" id="papel-admin" role="tabpanel" aria-labelledby="tab-admin" tabindex="0">
+            <div class="row align-items-center g-4">
+              <div class="col-md-2 text-center"><i class="bi bi-person-badge role-icon" aria-hidden="true"></i></div>
+              <div class="col-md-10"><h3>Administrador</h3><p>Descrição do perfil.</p></div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="papel-gestor" role="tabpanel" aria-labelledby="tab-gestor" tabindex="0">
+            <div class="row align-items-center g-4">
+              <div class="col-md-2 text-center"><i class="bi bi-clipboard-data role-icon" aria-hidden="true"></i></div>
+              <div class="col-md-10"><h3>Gestor</h3><p>Descrição do perfil.</p></div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="papel-tecnico" role="tabpanel" aria-labelledby="tab-tecnico" tabindex="0">
+            <div class="row align-items-center g-4">
+              <div class="col-md-2 text-center"><i class="bi bi-wrench role-icon" aria-hidden="true"></i></div>
+              <div class="col-md-10"><h3>Técnico</h3><p>Descrição do perfil.</p></div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="papel-operador" role="tabpanel" aria-labelledby="tab-operador" tabindex="0">
+            <div class="row align-items-center g-4">
+              <div class="col-md-2 text-center"><i class="bi bi-person-workspace role-icon" aria-hidden="true"></i></div>
+              <div class="col-md-10"><h3>Operador</h3><p>Descrição do perfil.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </template>
+
+    <!-- Em pausa nesta proposta: mantido no projeto, sem exibição -->
+    <template data-pausado>
+    <!-- ============ ACADEMY ============ -->
+    <section id="academy" class="section academy" aria-labelledby="t-academy">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-reveal>
+            <span class="eyebrow eyebrow-light">Academy</span>
+            <h2 id="t-academy" class="text-white">Título da seção</h2>
+            <p class="text-light-muted">Texto de apoio da seção.</p>
+            <a href="#contato" class="btn btn-accent mt-2">Ação</a>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="row g-3">
+              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-play-circle" aria-hidden="true"></i> Item 1</div></div>
+              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-journal-check" aria-hidden="true"></i> Item 2</div></div>
+              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-people" aria-hidden="true"></i> Item 3</div></div>
+              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-laptop" aria-hidden="true"></i> Item 4</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </template>
   </main>
 
   <!-- ============ FOOTER ============ -->
@@ -569,9 +551,10 @@
         <div class="col-6 col-lg-2">
           <h4>Conteúdo</h4>
           <ul class="list-unstyled">
-            <li><a href="#academy">Academy</a></li>
+            <li><span class="text-light-muted">Academy (em breve)</span></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="pages/documentos.html">Documentos</a></li>
+            <li><a href="pages/privacidade.html">Privacidade</a></li>
           </ul>
         </div>
         <div class="col-6 col-lg-2">
