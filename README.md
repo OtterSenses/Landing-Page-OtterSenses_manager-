@@ -32,6 +32,7 @@ dependências de execução.
 | Voltar ao topo | Botão flutuante após rolar a página | `back-to-top.js` |
 | Revelação animada | Entrada escalonada dos blocos; respeita `prefers-reduced-motion` | `reveal.js` |
 | Painel ilustrativo | Tanques com variação simulada; pausa fora da tela e em aba inativa | `tanks.js` |
+| Vídeo em pop-up | Abre o vídeo de "Como funciona" (YouTube ou `.mp4`, em `data-video`) | `video-popup.js` |
 | Lightbox | Ampliação da imagem do dispositivo com `<dialog>` nativo | `lightbox.js` |
 | Formulário de contato | Validação por campo (e-mail ou WhatsApp), contador e envio simulado | `contact-form.js` |
 | Seleção de plano | O botão do plano preenche um campo oculto e exibe o plano escolhido | `contact-form.js` |

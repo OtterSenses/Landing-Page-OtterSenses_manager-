@@ -101,28 +101,6 @@
 .feature-card p { color: var(--os-muted); margin: 0; }
 
 /* como funciona */
-.step {
-  position: relative; height: 100%; text-align: center;
-  padding: 2.25rem 1.5rem 1.75rem; border-radius: var(--os-radius);
-  background: #fff; border: 1px solid var(--os-border);
-}
-.step-num {
-  position: absolute; top: -16px; left: 50%; transform: translateX(-50%);
-  width: 34px; height: 34px; border-radius: 50%;
-  display: grid; place-items: center; font-weight: 700;
-  background: var(--os-navy); color: #fff;
-}
-.step-icon { font-size: 2.2rem; color: var(--os-teal-dark); }
-.step h3 { font-size: 1.1rem; font-weight: 700; margin-top: .75rem; }
-.step p { color: var(--os-muted); margin: 0; }
-@media (min-width: 992px) {
-  .steps > div:not(:last-child) .step::after {
-    content: "\F138"; font-family: "bootstrap-icons";
-    position: absolute; right: -22px; top: 50%; transform: translateY(-50%);
-    color: var(--os-teal); font-size: 1.3rem; z-index: 1;
-  }
-}
-
 /* papéis */
 .role-tabs .nav-link {
   color: var(--os-muted); font-weight: 600; border-radius: 999px; padding: .55rem 1.25rem;
@@ -266,21 +244,57 @@
 .contact-form .form-check-label { flex: 1; min-height: 44px; padding: .6rem 0; cursor: pointer; }
 .contact-form .form-check .invalid-feedback { flex-basis: 100%; }
 
-/* espaço reservado para o vídeo */
+/* como funciona: fluxo vertical */
+.flow { list-style: none; margin: 0; padding: 0; }
+.flow-step { position: relative; display: flex; align-items: center; gap: 1rem; padding-bottom: 1rem; }
+.flow-step:last-child { padding-bottom: 0; }
+.flow-step:not(:last-child)::before {
+  content: ""; position: absolute; left: 17px; top: 50%; bottom: -50%;
+  width: 2px; background: var(--os-teal); opacity: .5;
+}
+.flow-num {
+  position: relative; z-index: 1; flex: 0 0 36px; height: 36px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; background: var(--os-navy); color: #fff;
+}
+.flow-card {
+  flex: 1; display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem;
+  background: #fff; border: 1px solid var(--os-border); border-radius: var(--os-radius);
+}
+.flow-icon { font-size: 1.8rem; color: var(--os-teal-dark); }
+.flow-card h3 { font-size: 1.05rem; font-weight: 700; margin: 0 0 .15rem; }
+.flow-card p { color: var(--os-muted); margin: 0; }
+
+/* miniatura do vídeo (abre o pop-up) */
 .video-box {
-  aspect-ratio: 16 / 9; max-width: 860px; margin: 0 auto;
+  width: 100%; aspect-ratio: 16 / 9; border: 0; cursor: pointer;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem;
   border-radius: var(--os-radius); color: #E3EDF3; text-align: center; padding: 1rem;
   background: radial-gradient(500px 260px at 50% 40%, rgba(20,184,166,.28), transparent 70%), var(--os-navy);
+  box-shadow: 0 16px 40px rgba(11,31,46,.18); transition: transform .25s, box-shadow .25s;
 }
-.video-box i { font-size: 3.5rem; color: #5EEAD4; line-height: 1; }
+.video-box:hover { transform: translateY(-3px); box-shadow: 0 22px 48px rgba(11,31,46,.26); }
+.video-box i { font-size: 4rem; color: #5EEAD4; line-height: 1; }
 
-/* quem somos: equipe */
-.team-avatar {
-  width: 72px; height: 72px; margin: 0 auto 1rem; border-radius: 50%;
-  display: grid; place-items: center; font-size: 2rem;
-  color: var(--os-teal-dark); background: rgba(20,184,166,.12);
+/* pop-up do vídeo */
+.video-popup { border: 0; padding: 0; background: transparent; width: min(92vw, 960px); overflow: visible; }
+.video-popup::backdrop { background: rgba(7,23,35,.85); backdrop-filter: blur(4px); }
+.video-frame {
+  aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden;
+  background: var(--os-navy); color: #fff; border-radius: var(--os-radius); font-size: 1.25rem;
 }
+.video-frame iframe, .video-frame video { width: 100%; height: 100%; border: 0; }
+.video-frame p { margin: 0; }
+
+/* quem somos: foto, nome e função */
+.team-member { margin: 0; text-align: center; }
+.team-photo {
+  width: 160px; height: 160px; margin: 0 auto 1rem; border-radius: 50%; overflow: hidden;
+  display: grid; place-items: center; font-size: 4rem;
+  color: var(--os-teal-dark); background: rgba(20,184,166,.12); border: 3px solid rgba(20,184,166,.4);
+}
+.team-photo img { width: 100%; height: 100%; object-fit: cover; }
+.team-member strong { display: block; font-size: 1.1rem; }
+.team-member span { color: var(--os-muted); }
 
 /* impressão e PDF do termo */
 @page { margin: 18mm 16mm; }
