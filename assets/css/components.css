@@ -272,8 +272,16 @@
   background: radial-gradient(500px 260px at 50% 40%, rgba(20,184,166,.28), transparent 70%), var(--os-navy);
   box-shadow: 0 16px 40px rgba(11,31,46,.18); transition: transform .25s, box-shadow .25s;
 }
+.video-box { position: relative; overflow: hidden; justify-content: flex-end; align-items: flex-start; padding: 0; }
+.video-cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.video-caption {
+  position: relative; width: 100%; display: flex; align-items: center; gap: .85rem; text-align: left;
+  padding: 3rem 1.25rem 1.1rem; background: linear-gradient(transparent, rgba(7,23,35,.9));
+}
+.video-caption strong { display: block; font-size: 1.1rem; color: #fff; }
+.video-caption small { display: block; color: #C8D7E2; }
 .video-box:hover { transform: translateY(-3px); box-shadow: 0 22px 48px rgba(11,31,46,.26); }
-.video-box i { font-size: 4rem; color: #5EEAD4; line-height: 1; }
+.video-box i { font-size: 3.25rem; color: #5EEAD4; line-height: 1; }
 
 /* pop-up do vídeo */
 .video-popup { border: 0; padding: 0; background: transparent; width: min(92vw, 960px); overflow: visible; }
