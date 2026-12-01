@@ -175,44 +175,46 @@
           <h2 id="t-como">Título da seção</h2>
         </div>
 
-        <div class="video-box mt-4 mb-5" data-reveal>
-          <i class="bi bi-play-circle-fill" aria-hidden="true"></i>
-          <strong>Vídeo de apresentação</strong>
-          <span class="text-light-muted">Em breve</span>
-        </div>
-
-        <div class="row g-4 mt-2 steps">
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">1</span>
-              <i class="bi bi-cpu step-icon" aria-hidden="true"></i>
-              <h3>Etapa 1</h3>
-              <p>Descrição breve.</p>
-            </div>
+        <div class="row g-5 align-items-center mt-0">
+          <div class="col-lg-5" data-reveal>
+            <ol class="flow">
+              <li class="flow-step">
+                <span class="flow-num" aria-hidden="true">1</span>
+                <div class="flow-card">
+                  <i class="bi bi-cpu flow-icon" aria-hidden="true"></i>
+                  <div><h3>Etapa 1</h3><p>Descrição breve.</p></div>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="flow-num" aria-hidden="true">2</span>
+                <div class="flow-card">
+                  <i class="bi bi-cloud-arrow-up flow-icon" aria-hidden="true"></i>
+                  <div><h3>Etapa 2</h3><p>Descrição breve.</p></div>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="flow-num" aria-hidden="true">3</span>
+                <div class="flow-card">
+                  <i class="bi bi-display flow-icon" aria-hidden="true"></i>
+                  <div><h3>Etapa 3</h3><p>Descrição breve.</p></div>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="flow-num" aria-hidden="true">4</span>
+                <div class="flow-card">
+                  <i class="bi bi-person-gear flow-icon" aria-hidden="true"></i>
+                  <div><h3>Etapa 4</h3><p>Descrição breve.</p></div>
+                </div>
+              </li>
+            </ol>
           </div>
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">2</span>
-              <i class="bi bi-cloud-arrow-up step-icon" aria-hidden="true"></i>
-              <h3>Etapa 2</h3>
-              <p>Descrição breve.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">3</span>
-              <i class="bi bi-display step-icon" aria-hidden="true"></i>
-              <h3>Etapa 3</h3>
-              <p>Descrição breve.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3" data-reveal>
-            <div class="step">
-              <span class="step-num">4</span>
-              <i class="bi bi-person-gear step-icon" aria-hidden="true"></i>
-              <h3>Etapa 4</h3>
-              <p>Descrição breve.</p>
-            </div>
+          <div class="col-lg-7" data-reveal>
+            <!-- Para publicar o vídeo, preencha data-video com o link do YouTube ou o caminho de um .mp4 -->
+            <button type="button" class="video-box" data-video="" aria-haspopup="dialog">
+              <i class="bi bi-play-circle-fill" aria-hidden="true"></i>
+              <strong>Veja como funciona</strong>
+              <span class="text-light-muted">Clique para abrir o vídeo</span>
+            </button>
           </div>
         </div>
       </div>
@@ -357,60 +359,51 @@
       <div class="container">
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">Quem somos</span>
-          <h2 id="t-quem">Tecnologia para cuidar da água de quem produz</h2>
-          <p>Texto de exemplo: somos a equipe da OtterSenses e desenvolvemos soluções de monitoramento
-            para que produtores acompanhem seus tanques com mais segurança e menos trabalho manual.</p>
+          <h2 id="t-quem">Quem desenvolve o OtterSenses</h2>
+          <p>Somos os desenvolvedores do OtterSenses Manager, um projeto da UMC realizado em conjunto
+            com o laboratório.</p>
         </div>
 
-        <div class="row g-4 mt-2">
-          <div class="col-md-4" data-reveal>
-            <div class="feature-card text-center">
-              <div class="feature-icon mx-auto"><i class="bi bi-bullseye" aria-hidden="true"></i></div>
-              <h3>Missão</h3>
-              <p>Exemplo: tornar o monitoramento de tanques simples e acessível.</p>
-            </div>
+        <div class="row g-4 mt-2 justify-content-center">
+          <div class="col-sm-6 col-lg-3" data-reveal>
+            <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
+            <figure class="team-member">
+              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <figcaption>
+                <strong>A definir</strong>
+                <span>Função: a definir</span>
+              </figcaption>
+            </figure>
           </div>
-          <div class="col-md-4" data-reveal>
-            <div class="feature-card text-center">
-              <div class="feature-icon mx-auto"><i class="bi bi-eye" aria-hidden="true"></i></div>
-              <h3>Visão</h3>
-              <p>Exemplo: ser referência em inteligência ambiental para produtores.</p>
-            </div>
+          <div class="col-sm-6 col-lg-3" data-reveal>
+            <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
+            <figure class="team-member">
+              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <figcaption>
+                <strong>A definir</strong>
+                <span>Função: a definir</span>
+              </figcaption>
+            </figure>
           </div>
-          <div class="col-md-4" data-reveal>
-            <div class="feature-card text-center">
-              <div class="feature-icon mx-auto"><i class="bi bi-heart" aria-hidden="true"></i></div>
-              <h3>Valores</h3>
-              <p>Exemplo: transparência, cuidado com o meio ambiente e proximidade com o cliente.</p>
-            </div>
+          <div class="col-sm-6 col-lg-3" data-reveal>
+            <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
+            <figure class="team-member">
+              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <figcaption>
+                <strong>A definir</strong>
+                <span>Função: a definir</span>
+              </figcaption>
+            </figure>
           </div>
-        </div>
-
-        <h3 class="text-center fw-bold mt-5 mb-4">Nossa equipe</h3>
-        <div class="row g-4 justify-content-center">
-          <div class="col-sm-6 col-lg-4" data-reveal>
-            <div class="feature-card text-center">
-              <div class="team-avatar"><i class="bi bi-person" aria-hidden="true"></i></div>
-              <h4 class="h5 fw-bold">Nome da pessoa</h4>
-              <p class="fw-semibold mb-1">Desenvolvimento</p>
-              <p>Exemplo: cuida da plataforma web.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-reveal>
-            <div class="feature-card text-center">
-              <div class="team-avatar"><i class="bi bi-person" aria-hidden="true"></i></div>
-              <h4 class="h5 fw-bold">Nome da pessoa</h4>
-              <p class="fw-semibold mb-1">Hardware e sensores</p>
-              <p>Exemplo: cuida do dispositivo.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-reveal>
-            <div class="feature-card text-center">
-              <div class="team-avatar"><i class="bi bi-person" aria-hidden="true"></i></div>
-              <h4 class="h5 fw-bold">Nome da pessoa</h4>
-              <p class="fw-semibold mb-1">Atendimento</p>
-              <p>Exemplo: acompanha os clientes.</p>
-            </div>
+          <div class="col-sm-6 col-lg-3" data-reveal>
+            <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
+            <figure class="team-member">
+              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <figcaption>
+                <strong>A definir</strong>
+                <span>Função: a definir</span>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </div>
@@ -645,6 +638,11 @@
   <dialog id="lightbox" class="lightbox" aria-label="Imagem ampliada">
     <button type="button" class="lightbox-close" data-close aria-label="Fechar"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
     <img alt="">
+  </dialog>
+
+  <dialog id="videoPopup" class="video-popup" aria-label="Vídeo: como funciona">
+    <button type="button" class="lightbox-close" data-close aria-label="Fechar vídeo"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+    <div class="video-frame" data-frame></div>
   </dialog>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"

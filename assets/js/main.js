@@ -7,6 +7,7 @@ import { initReveal } from "./modules/reveal.js";
 import { initTanks } from "./modules/tanks.js";
 import { initLightbox } from "./modules/lightbox.js";
 import { initContactForm } from "./modules/contact-form.js";
+import { initVideoPopup } from "./modules/video-popup.js";
 
 window.__osReady = true;
 
@@ -18,3 +19,4 @@ initReveal();
 initTanks();
 initLightbox();
 initContactForm();
+initVideoPopup();
