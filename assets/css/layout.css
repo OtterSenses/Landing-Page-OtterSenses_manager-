@@ -44,7 +44,7 @@
 .section-head p { color: var(--os-muted); font-size: 1.1rem; }
 .eyebrow {
   display: inline-block; margin-bottom: .6rem;
-  color: var(--os-teal-dark); font-weight: 700; font-size: .8rem;
+  color: var(--os-teal-dark); font-weight: 700; font-size: .9rem;
   text-transform: uppercase; letter-spacing: .12em;
 }
 .eyebrow-light { color: #5EEAD4; }

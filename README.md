@@ -86,6 +86,7 @@ Acesse `http://localhost:8000` (altere a porta com a variável `PORT`).
 | `npm start` | Servidor local em `http://localhost:8000` |
 | `npm run check` | Valida sintaxe dos JS, imports, links locais, âncoras e ids duplicados |
 | `npm run build` | Copia os arquivos publicáveis para `dist/` |
+| `npm run pdf` | Regera o PDF do termo (requer Edge ou Chrome); rode após alterar o texto |
 | `npm test` | Executa `check` e `build` |
 
 ## Deploy (GitHub Pages)

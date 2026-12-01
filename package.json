@@ -10,6 +10,7 @@
     "start": "node scripts/serve.mjs",
     "check": "node scripts/check.mjs",
     "build": "node scripts/build.mjs",
+    "pdf": "node scripts/pdf.mjs",
     "test": "npm run check && npm run build"
   }
 }
