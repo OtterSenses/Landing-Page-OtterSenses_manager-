@@ -234,3 +234,20 @@
 .doc-toc a { color: var(--os-teal-dark); text-decoration: none; }
 .doc-toc a:hover { text-decoration: underline; }
 @media (max-width: 575.98px) { .doc-toc ol { columns: 1; } }
+
+/* Antes/Depois com números */
+.compare-number { font-size: 2.5rem; font-weight: 800; line-height: 1; color: var(--os-navy); }
+.compare-number small { display: block; margin-top: .35rem; font-size: .85rem; font-weight: 500; color: var(--os-muted); }
+
+/* formulário reduzido */
+.form-required { font-size: .85rem; color: var(--os-muted); }
+.plan-selected { font-weight: 600; color: var(--os-teal-dark); }
+.plan-selected:empty { margin: 0; }
+
+/* impressão do termo */
+@media print {
+  .navbar, .footer, .no-print, .doc-toc, .read-progress, .skip-link { display: none !important; }
+  .section, .section-alt { padding: 0; background: #fff; }
+  .document-content { border: 0 !important; padding: 0 !important; }
+}
+#resumo-titulo + ol { columns: 1; }
