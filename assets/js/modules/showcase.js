@@ -1,5 +1,5 @@
 /** Topo: carrossel e painel interativo dos viveiros (todos os dados são simulados). */
-const SLIDE_MS = 6000;
+const SLIDE_MS = 6000; // mesma duração de .showcase-progress em interactive.css
 const TICK_MS = 2500;
 const LOW_O2 = 4;
 const format = (value) => value.toFixed(1).replace(".", ",");
@@ -77,14 +77,21 @@ export function initShowcase() {
   const buttons = slides.map((slide, i) => {
     const dot = document.createElement("button");
     dot.type = "button";
+    dot.textContent = slide.dataset.tab ?? slide.getAttribute("aria-label").replace(" de monitoramento", "");
     dot.setAttribute("aria-label", `Ir para: ${slide.getAttribute("aria-label")}`);
     dot.addEventListener("click", () => go(i));
     dots.append(dot);
     return dot;
   });
 
+  const bar = root.querySelector(".showcase-progress span");
   const schedule = () => {
     clearTimeout(timer);
+    bar.classList.remove("running");
+    if (playing && !held) {
+      void bar.offsetWidth; // reinicia a animação
+      bar.classList.add("running");
+    }
     if (playing && !held) timer = setTimeout(() => (document.hidden ? schedule() : go(index + 1)), SLIDE_MS);
   };
 
