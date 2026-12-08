@@ -103,7 +103,7 @@ export function initContactForm() {
       });
       setPlan("");
       counter.textContent = "0";
-      setStatus("Protótipo: o formulário foi validado, mas nada foi enviado.", "info");
+      setStatus("Formulário em demonstração: seus dados não foram enviados nem armazenados.", "info");
     } catch {
       setStatus("Não foi possível enviar agora. Tente novamente em instantes.", "danger");
     } finally {

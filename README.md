@@ -7,8 +7,8 @@ Landing page do **OtterSenses Manager**, plataforma de monitoramento industrial 
 Site estático em **HTML + Bootstrap 5 + JavaScript puro (módulos ES)**, sem framework e sem
 dependências de execução.
 
-> **Estado atual:** a estrutura visual está pronta, mas os textos são **provisórios**
-> (placeholders). O conteúdo definitivo será definido posteriormente.
+> **Estado atual:** conteúdo preenchido a partir da documentação do projeto. O formulário ainda é
+> uma demonstração, e funções de telemetria, WhatsApp e automação estão em desenvolvimento.
 
 ## Sumário
 
@@ -111,7 +111,8 @@ GitHub Actions**.
 
 ## Pendências
 
-- **Conteúdo definitivo:** substituir todos os textos provisórios.
+- **Equipe:** fotos, funções de cada integrante e nome do laboratório.
+- **Planos:** confirmar módulos e valores.
 - **Formulário de contato:** não envia os dados. O ponto de integração é `submitContact()`
   em `assets/js/modules/contact-form.js`.
 - **Imagem do dispositivo:** mostra LoRaWAN e sensores de qualidade da água; alinhar com a
