@@ -31,7 +31,8 @@ dependências de execução.
 | Scrollspy | Destaca no menu a seção visível (`aria-current`) | `scrollspy.js` |
 | Voltar ao topo | Botão flutuante após rolar a página | `back-to-top.js` |
 | Revelação animada | Entrada escalonada dos blocos; respeita `prefers-reduced-motion` | `reveal.js` |
-| Painel ilustrativo | Tanques com variação simulada; pausa fora da tela e em aba inativa | `tanks.js` |
+| Carrossel e painel ilustrativo | Slides com controles e pausa; viveiros clicáveis com leituras e gráfico simulados | `showcase.js` |
+| Detalhes ao clicar | Etapas do fluxo, partes do dispositivo e "Saiba mais" dos recursos | `disclosures.js` |
 | Vídeo em pop-up | Abre o vídeo de "Como funciona" (YouTube ou `.mp4`, em `data-video`) | `video-popup.js` |
 | Lightbox | Ampliação da imagem do dispositivo com `<dialog>` nativo | `lightbox.js` |
 | Formulário de contato | Validação por campo (e-mail ou WhatsApp), contador e envio simulado | `contact-form.js` |
