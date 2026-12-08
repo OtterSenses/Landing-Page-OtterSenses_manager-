@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/layout.css">
   <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/interactive.css">
 </head>
 <body>
 
@@ -51,6 +52,7 @@
           <li class="nav-item"><a class="nav-link text-nowrap" href="#solucao">Problema</a></li>
           <li class="nav-item"><a class="nav-link text-nowrap" href="#como-funciona">Como funciona</a></li>
           <li class="nav-item"><a class="nav-link text-nowrap" href="#recursos">Recursos</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" href="#academy">Academy</a></li>
           <li class="nav-item"><a class="nav-link text-nowrap" href="#planos">Planos</a></li>
           <li class="nav-item"><a class="nav-link text-nowrap" href="#faq">FAQ</a></li>
           <li class="nav-item ms-lg-2"><a class="btn btn-accent btn-sm px-3 text-nowrap" href="#contato">Contato</a></li>
@@ -71,7 +73,7 @@
               A água do seu viveiro,<br>
               <span class="text-gradient">sob acompanhamento.</span>
             </h1>
-            <p class="lead text-light-muted mt-3">Sensores na água e uma plataforma web para acompanhar oxigênio, pH e temperatura e agir antes que o problema vire perda.</p>
+            <p class="lead text-light-muted mt-3">Sensores dentro do viveiro e uma plataforma no navegador para acompanhar oxigênio dissolvido, pH e temperatura, receber alertas e organizar o trabalho da equipe antes que um problema vire perda.</p>
             <div class="d-flex flex-wrap gap-3 mt-4">
               <a href="#contato" class="btn btn-accent btn-lg px-4">Solicitar demonstração</a>
               <a href="#como-funciona" class="btn btn-outline-light btn-lg px-4">Ver como funciona</a>
@@ -83,49 +85,81 @@
             </ul>
           </div>
 
-          <!-- Mock do painel (dados ilustrativos, atualizados por modules/tanks.js) -->
+          <!-- Carrossel: painel interativo e imagens (dados ilustrativos, modules/showcase.js) -->
           <div class="col-lg-6" data-reveal>
-            <div class="dashboard-mock" role="img" aria-label="Ilustração do painel de monitoramento com o oxigênio de três viveiros">
-              <div class="mock-top" aria-hidden="true">
-                <span class="dot bg-danger"></span><span class="dot bg-warning"></span><span class="dot bg-success"></span>
-                <span class="mock-title">Painel · Oxigênio dissolvido</span>
-                <span class="live"><span class="live-dot"></span> Simulação</span>
+            <div class="showcase" data-carousel role="region" aria-roledescription="carrossel" aria-label="Conheça o OtterSenses">
+              <div class="showcase-window">
+                <div class="showcase-track">
+                  <div class="showcase-slide" role="group" aria-roledescription="slide" aria-label="Painel de monitoramento">
+                    <div class="mock-top">
+                      <span class="mock-title"><i class="bi bi-activity" aria-hidden="true"></i> Painel dos viveiros</span>
+                      <span class="live"><span class="live-dot"></span> Simulação</span>
+                    </div>
+                    <div class="mock-body">
+                      <p class="mock-help">Oxigênio dissolvido (mg/L). Toque em um viveiro para ver os detalhes.</p>
+                      <div class="tank-grid">
+                        <button type="button" class="tank-card" aria-pressed="true" data-tank="V-01" data-o2="6.2" data-ph="7.2" data-temp="27.4">
+                          <span class="tank"><span class="tank-fill"></span></span>
+                          <span class="tank-info"><strong>V-01</strong><span class="tank-value">6,2</span></span>
+                        </button>
+                        <button type="button" class="tank-card" aria-pressed="false" data-tank="V-02" data-o2="5.1" data-ph="7" data-temp="27.9">
+                          <span class="tank"><span class="tank-fill"></span></span>
+                          <span class="tank-info"><strong>V-02</strong><span class="tank-value">5,1</span></span>
+                        </button>
+                        <button type="button" class="tank-card warn" aria-pressed="false" data-tank="V-03" data-o2="3.4" data-ph="6.8" data-temp="28.6">
+                          <span class="tank"><span class="tank-fill"></span></span>
+                          <span class="tank-info"><strong>V-03</strong><span class="tank-value">3,4</span></span>
+                        </button>
+                      </div>
+                      <div class="readings">
+                        <div><small>Oxigênio</small><strong data-read="o2">6,2</strong><span>mg/L</span></div>
+                        <div><small>pH</small><strong data-read="ph">7,2</strong><span>&nbsp;</span></div>
+                        <div><small>Temperatura</small><strong data-read="temp">27,4</strong><span>°C</span></div>
+                      </div>
+                      <div class="chart">
+                        <small>Oxigênio do <span data-read="name">V-01</span> nas últimas horas</small>
+                        <svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true">
+                          <line class="chart-limit" x1="0" x2="300" y1="48" y2="48"></line>
+                          <path class="chart-area"></path><path class="chart-line"></path>
+                        </svg>
+                      </div>
+                      <p class="mock-status" data-read="status" aria-live="polite">V-01 dentro da faixa simulada.</p>
+                    </div>
+                  </div>
+
+                  <div class="showcase-slide" role="group" aria-roledescription="slide" aria-label="Dispositivo">
+                    <img class="showcase-img" src="assets/img/dispositivo-ottersenses.jpg" alt="Protótipo do dispositivo OtterSenses com sensores, antena e painel solar" width="1024" height="1024">
+                    <div class="showcase-caption"><strong>O equipamento na água</strong><span>Sensores, transmissão por LoRaWAN e energia solar.</span></div>
+                  </div>
+
+                  <div class="showcase-slide" role="group" aria-roledescription="slide" aria-label="Alertas e tarefas">
+                    <div class="mock-top"><span class="mock-title"><i class="bi bi-bell" aria-hidden="true"></i> Alertas e tarefas</span><span class="live"><span class="live-dot"></span> Simulação</span></div>
+                    <div class="mock-body">
+                      <div class="mock-alert"><i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i><div><strong>Oxigênio baixo no V-03</strong><small class="d-block">Verificar o viveiro e a aeração</small></div></div>
+                      <div class="mock-alert mock-alert-info mt-3"><i class="bi bi-info-circle-fill" aria-hidden="true"></i><div><strong>pH do V-02 em observação</strong><small class="d-block">Comparar com a próxima medição</small></div></div>
+                      <div class="mock-rows mt-3">
+                        <div><i class="bi bi-wrench-adjustable" aria-hidden="true"></i> Limpeza dos sensores <span class="tag">amanhã</span></div>
+                        <div><i class="bi bi-kanban" aria-hidden="true"></i> Biometria do lote <span class="tag tag-ok">no prazo</span></div>
+                        <div><i class="bi bi-droplet" aria-hidden="true"></i> Conferir o aerador do V-03 <span class="tag">hoje</span></div>
+                        <div><i class="bi bi-file-earmark-text" aria-hidden="true"></i> Relatório semanal <span class="tag tag-ok">pronto</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="showcase-slide" role="group" aria-roledescription="slide" aria-label="Vídeo">
+                    <img class="showcase-img" src="assets/img/capa-video.jpg" alt="Capa do vídeo de apresentação da OtterSenses" width="1280" height="720">
+                    <div class="showcase-caption"><strong>Veja em vídeo</strong><span><a href="#como-funciona">Assista em "Como funciona"</a></span></div>
+                  </div>
+                </div>
               </div>
-              <div class="mock-body" aria-hidden="true">
-                <div class="row g-3">
-                  <div class="col-4">
-                    <div class="tank-card">
-                      <div class="tank"><div class="tank-fill" data-level="62"></div></div>
-                      <div class="tank-info"><strong>V-01</strong><span class="tank-value">6,2</span></div>
-                    </div>
-                  </div>
-                  <div class="col-4">
-                    <div class="tank-card">
-                      <div class="tank"><div class="tank-fill" data-level="51"></div></div>
-                      <div class="tank-info"><strong>V-02</strong><span class="tank-value">5,1</span></div>
-                    </div>
-                  </div>
-                  <div class="col-4">
-                    <div class="tank-card">
-                      <div class="tank"><div class="tank-fill" data-level="34"></div></div>
-                      <div class="tank-info"><strong>V-03</strong><span class="tank-value">3,4</span></div>
-                    </div>
-                  </div>
-                </div>
-                <div class="mock-alert mt-3">
-                  <i class="bi bi-exclamation-triangle-fill"></i>
-                  <div>
-                    <strong>Oxigênio baixo no V-03 (mg/L)</strong>
-                    <small class="d-block">Verifique o viveiro e a aeração</small>
-                  </div>
-                </div>
-                <div class="mock-rows mt-3">
-                  <div><i class="bi bi-wrench-adjustable"></i> Limpeza dos sensores <span class="tag">amanhã</span></div>
-                  <div><i class="bi bi-kanban"></i> Biometria do lote <span class="tag tag-ok">no prazo</span></div>
-                </div>
+              <div class="showcase-controls">
+                <button type="button" data-prev aria-label="Slide anterior"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <div class="showcase-dots" data-dots></div>
+                <button type="button" data-next aria-label="Próximo slide"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+                <button type="button" data-play aria-label="Pausar apresentação"><i class="bi bi-pause-fill" aria-hidden="true"></i></button>
               </div>
             </div>
-            <p class="mock-caption">Ilustração com dados simulados.</p>
+            <p class="mock-caption">Ilustrações com dados simulados.</p>
           </div>
         </div>
       </div>
@@ -137,7 +171,7 @@
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">Problema</span>
           <h2 id="t-solucao">O oxigênio pode cair quando ninguém está olhando</h2>
-          <p>Quedas de oxigênio são comuns ao amanhecer e podem causar perdas em poucas horas.</p>
+          <p>Durante a noite não há fotossíntese, e o oxigênio costuma chegar ao ponto mais baixo perto do amanhecer. Sem medições nesse intervalo, o problema pode ser percebido tarde demais.</p>
         </div>
 
         <div class="row g-4 mt-2">
@@ -171,42 +205,105 @@
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">Como funciona</span>
           <h2 id="t-como">Da água até a sua decisão</h2>
+          <p>Cinco etapas do fluxo planejado. Clique em cada uma para ver os detalhes.</p>
         </div>
 
-        <div class="row g-5 align-items-center mt-0">
-          <div class="col-lg-5" data-reveal>
-            <ol class="flow">
-              <li class="flow-step">
+        <div class="row g-5 align-items-start mt-0">
+          <div class="col-lg-6" data-reveal>
+            <ol class="flow" data-flow>
+              <li class="flow-step active">
                 <span class="flow-num" aria-hidden="true">1</span>
                 <div class="flow-card">
-                  <i class="bi bi-cpu flow-icon" aria-hidden="true"></i>
-                  <div><h3>Sensores no viveiro</h3><p>Medem a qualidade da água.</p></div>
+                  <h3>
+                    <button type="button" class="flow-toggle" aria-expanded="true" aria-controls="etapa1">
+                      <i class="bi bi-cpu flow-icon" aria-hidden="true"></i>
+                      <span><strong>Medição no viveiro</strong><small>Sensores medem a água onde os peixes estão.</small></span>
+                      <i class="bi bi-chevron-down flow-chevron" aria-hidden="true"></i>
+                    </button>
+                  </h3>
+                  <div class="flow-detail" id="etapa1">
+                    <div>
+                      <p>Os sensores ficam imersos e ligados a um microcontrolador ESP32, que faz as leituras em intervalos regulares.</p>
+                      <ul><li>Oxigênio dissolvido, pH e temperatura</li><li>Equipamento alimentado por energia solar</li><li>Limpeza e calibração periódicas dos sensores</li></ul>
+                    </div>
+                  </div>
                 </div>
               </li>
               <li class="flow-step">
                 <span class="flow-num" aria-hidden="true">2</span>
                 <div class="flow-card">
-                  <i class="bi bi-cloud-arrow-up flow-icon" aria-hidden="true"></i>
-                  <div><h3>Envio por LoRaWAN</h3><p>Leituras seguem até um gateway local.</p></div>
+                  <h3>
+                    <button type="button" class="flow-toggle" aria-expanded="false" aria-controls="etapa2">
+                      <i class="bi bi-broadcast flow-icon" aria-hidden="true"></i>
+                      <span><strong>Envio por LoRaWAN</strong><small>As leituras percorrem a fazenda sem fios.</small></span>
+                      <i class="bi bi-chevron-down flow-chevron" aria-hidden="true"></i>
+                    </button>
+                  </h3>
+                  <div class="flow-detail" id="etapa2">
+                    <div>
+                      <p>O dispositivo transmite os dados por rádio de longo alcance e baixo consumo até um gateway instalado na propriedade.</p>
+                      <ul><li>Não exige Wi-Fi em cada viveiro</li><li>Um gateway pode atender vários pontos</li><li>O alcance depende do relevo e da instalação</li></ul>
+                    </div>
+                  </div>
                 </div>
               </li>
               <li class="flow-step">
                 <span class="flow-num" aria-hidden="true">3</span>
                 <div class="flow-card">
-                  <i class="bi bi-display flow-icon" aria-hidden="true"></i>
-                  <div><h3>Painel web</h3><p>Você acompanha cada viveiro.</p></div>
+                  <h3>
+                    <button type="button" class="flow-toggle" aria-expanded="false" aria-controls="etapa3">
+                      <i class="bi bi-display flow-icon" aria-hidden="true"></i>
+                      <span><strong>Registro e painel</strong><small>A plataforma organiza os dados por viveiro.</small></span>
+                      <i class="bi bi-chevron-down flow-chevron" aria-hidden="true"></i>
+                    </button>
+                  </h3>
+                  <div class="flow-detail" id="etapa3">
+                    <div>
+                      <p>Do gateway as leituras seguem para a plataforma web, onde podem ser consultadas pelo navegador, no computador ou no celular.</p>
+                      <ul><li>Valores atuais de cada viveiro</li><li>Histórico para comparar dias e horários</li><li>Acesso conforme o perfil de cada pessoa</li></ul>
+                    </div>
+                  </div>
                 </div>
               </li>
               <li class="flow-step">
                 <span class="flow-num" aria-hidden="true">4</span>
                 <div class="flow-card">
-                  <i class="bi bi-person-gear flow-icon" aria-hidden="true"></i>
-                  <div><h3>Alerta e ação</h3><p>A equipe age quando algo sai do limite.</p></div>
+                  <h3>
+                    <button type="button" class="flow-toggle" aria-expanded="false" aria-controls="etapa4">
+                      <i class="bi bi-bell flow-icon" aria-hidden="true"></i>
+                      <span><strong>Alerta</strong><small>Um limite atingido vira aviso.</small></span>
+                      <i class="bi bi-chevron-down flow-chevron" aria-hidden="true"></i>
+                    </button>
+                  </h3>
+                  <div class="flow-detail" id="etapa4">
+                    <div>
+                      <p>Quando uma leitura sai da faixa configurada para o viveiro, a central de alertas destaca o ponto que precisa de atenção.</p>
+                      <ul><li>Limites ajustáveis à sua criação</li><li>Histórico do que aconteceu e quando</li><li>Aviso por WhatsApp previsto para o produto</li></ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="flow-num" aria-hidden="true">5</span>
+                <div class="flow-card">
+                  <h3>
+                    <button type="button" class="flow-toggle" aria-expanded="false" aria-controls="etapa5">
+                      <i class="bi bi-person-check flow-icon" aria-hidden="true"></i>
+                      <span><strong>Ação e acompanhamento</strong><small>A equipe age e registra o que foi feito.</small></span>
+                      <i class="bi bi-chevron-down flow-chevron" aria-hidden="true"></i>
+                    </button>
+                  </h3>
+                  <div class="flow-detail" id="etapa5">
+                    <div>
+                      <p>O responsável confere o viveiro, toma a providência e registra. As tarefas e manutenções ficam visíveis para a equipe.</p>
+                      <ul><li>Inspeção no local e aeração quando necessário</li><li>Tarefas no quadro Kanban</li><li>Acionamento automático do aerador em desenvolvimento</li></ul>
+                    </div>
+                  </div>
                 </div>
               </li>
             </ol>
           </div>
-          <div class="col-lg-7" data-reveal>
+          <div class="col-lg-6 video-col" data-reveal>
             <!-- Para publicar o vídeo, preencha data-video com o link do YouTube ou o caminho de um .mp4 -->
             <button type="button" class="video-box" data-video="assets/video/como-funciona.mp4" aria-haspopup="dialog">
               <img class="video-cover" src="assets/img/capa-video.jpg" alt="" width="1280" height="720" loading="lazy">
@@ -231,24 +328,47 @@
 
         <div class="row align-items-center g-5 mt-0 mb-5">
           <div class="col-lg-5" data-reveal>
-            <h3>Dispositivo</h3>
-            <p>Protótipo pensado para ficar no viveiro, com alimentação por energia solar.</p>
-            <ul class="list-unstyled contact-points mt-4">
-              <li><i class="bi bi-droplet-half" aria-hidden="true"></i> Oxigênio dissolvido, pH e temperatura</li>
-              <li><i class="bi bi-reception-4" aria-hidden="true"></i> Antena de longo alcance (LoRaWAN)</li>
-              <li><i class="bi bi-lightning-charge" aria-hidden="true"></i> Acionamento de aerador (em desenvolvimento)</li>
-              <li><i class="bi bi-display" aria-hidden="true"></i> Caixa estanque, display e painel solar</li>
+            <h3>O dispositivo</h3>
+            <p>Um protótipo pensado para ficar ao lado do viveiro: mede a água, transmite os dados e se mantém com energia solar. Escolha uma parte para localizá-la na imagem.</p>
+            <ul class="device-parts list-unstyled mt-4">
+              <li class="device-part active">
+                <button type="button" data-part="sensores" aria-expanded="true" aria-controls="parte-sensores"><i class="bi bi-droplet-half" aria-hidden="true"></i> <span>Sensores na água</span></button>
+                <div class="flow-detail" id="parte-sensores"><div><p>Um sensor óptico de oxigênio dissolvido, um eletrodo de pH e um sensor de temperatura acompanham as condições do viveiro. O sensor de oxigênio tem proteção contra incrustação.</p></div></div>
+              </li>
+              <li class="device-part">
+                <button type="button" data-part="antena" aria-expanded="false" aria-controls="parte-antena"><i class="bi bi-reception-4" aria-hidden="true"></i> <span>Antena LoRaWAN</span></button>
+                <div class="flow-detail" id="parte-antena"><div><p>Envia as leituras a longa distância com pouco consumo de energia até o gateway da fazenda.</p></div></div>
+              </li>
+              <li class="device-part">
+                <button type="button" data-part="caixa" aria-expanded="false" aria-controls="parte-caixa"><i class="bi bi-box-seam" aria-hidden="true"></i> <span>Caixa estanque e display</span></button>
+                <div class="flow-detail" id="parte-caixa"><div><p>A eletrônica fica em uma caixa projetada para o ambiente úmido, com display de status e válvula de alívio.</p></div></div>
+              </li>
+              <li class="device-part">
+                <button type="button" data-part="aeracao" aria-expanded="false" aria-controls="parte-aeracao"><i class="bi bi-lightning-charge" aria-hidden="true"></i> <span>Controle de aeração</span></button>
+                <div class="flow-detail" id="parte-aeracao"><div><p>Módulo de relé para ligar a bomba de aeração. O acionamento automático ainda está em desenvolvimento.</p></div></div>
+              </li>
+              <li class="device-part">
+                <button type="button" data-part="solar" aria-expanded="false" aria-controls="parte-solar"><i class="bi bi-sun" aria-hidden="true"></i> <span>Energia solar e bateria</span></button>
+                <div class="flow-detail" id="parte-solar"><div><p>O painel solar carrega a bateria, para o equipamento funcionar onde não há tomada por perto.</p></div></div>
+              </li>
             </ul>
           </div>
           <div class="col-lg-7" data-reveal>
             <figure class="device-figure mb-0">
+              <div class="device-stage">
+                <button type="button" class="hotspot active" data-spot="sensores" style="left:47%;top:77%" aria-label="Mostrar: Sensores na água"></button>
+                <button type="button" class="hotspot" data-spot="antena" style="left:53.5%;top:15%" aria-label="Mostrar: Antena LoRaWAN"></button>
+                <button type="button" class="hotspot" data-spot="caixa" style="left:40.5%;top:40%" aria-label="Mostrar: Caixa estanque e display"></button>
+                <button type="button" class="hotspot" data-spot="aeracao" style="left:66%;top:46%" aria-label="Mostrar: Controle de aeração"></button>
+                <button type="button" class="hotspot" data-spot="solar" style="left:75%;top:28%" aria-label="Mostrar: Energia solar e bateria"></button>
               <button type="button" class="zoomable" data-lightbox="assets/img/dispositivo-ottersenses.jpg"
                       aria-label="Ampliar imagem do dispositivo">
                 <img src="assets/img/dispositivo-ottersenses.jpg"
                      alt="Dispositivo OtterSenses com caixa estanque, display, antena, sensores, módulo de relé, bomba de aeração, painel solar e bateria"
                      width="1024" height="1024" loading="lazy" class="img-fluid">
               </button>
-              <figcaption class="mock-caption">Imagem ilustrativa. Clique para ampliar.</figcaption>
+              </div>
+              <figcaption class="mock-caption">Imagem ilustrativa do protótipo. Clique nos pontos ou na imagem para ampliar.</figcaption>
             </figure>
           </div>
         </div>
@@ -258,6 +378,8 @@
               <div class="feature-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></div>
               <h3>Qualidade da água</h3>
               <p>Leituras dos sensores organizadas por viveiro.</p>
+              <div class="flow-detail" id="mais1"><div><p>Veja o valor atual e a evolução de oxigênio, pH e temperatura para entender como cada viveiro se comporta ao longo do dia.</p></div></div>
+              <button type="button" class="more-btn" aria-expanded="false" aria-controls="mais1"><span>Saiba mais</span> <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
@@ -265,6 +387,8 @@
               <div class="feature-icon"><i class="bi bi-bell" aria-hidden="true"></i></div>
               <h3>Central de alertas</h3>
               <p>Avisos quando um limite configurado é atingido, com histórico.</p>
+              <div class="flow-detail" id="mais2"><div><p>Cada aviso indica o viveiro e o que saiu da faixa. O histórico ajuda a identificar problemas que se repetem.</p></div></div>
+              <button type="button" class="more-btn" aria-expanded="false" aria-controls="mais2"><span>Saiba mais</span> <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
@@ -272,6 +396,8 @@
               <div class="feature-icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
               <h3>Manutenções</h3>
               <p>Cuidados com sensores e equipamentos, com agenda e registro.</p>
+              <div class="flow-detail" id="mais3"><div><p>Programe limpeza e calibração dos sensores e registre o que foi feito, por quem e quando.</p></div></div>
+              <button type="button" class="more-btn" aria-expanded="false" aria-controls="mais3"><span>Saiba mais</span> <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
@@ -279,6 +405,8 @@
               <div class="feature-icon"><i class="bi bi-kanban" aria-hidden="true"></i></div>
               <h3>Quadro de tarefas</h3>
               <p>Kanban para distribuir e acompanhar o trabalho da equipe.</p>
+              <div class="flow-detail" id="mais4"><div><p>Colunas para o que está a fazer, em andamento e concluído, com responsável por tarefa.</p></div></div>
+              <button type="button" class="more-btn" aria-expanded="false" aria-controls="mais4"><span>Saiba mais</span> <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
@@ -286,13 +414,39 @@
               <div class="feature-icon"><i class="bi bi-folder2-open" aria-hidden="true"></i></div>
               <h3>Documentos e relatórios</h3>
               <p>Arquivos e visão consolidada para apoiar a gestão.</p>
+              <div class="flow-detail" id="mais5"><div><p>Guarde arquivos da operação e reúna as informações de um período para apoiar decisões.</p></div></div>
+              <button type="button" class="more-btn" aria-expanded="false" aria-controls="mais5"><span>Saiba mais</span> <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
-              <div class="feature-icon"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
+              <div class="feature-icon"><i class="bi bi-people" aria-hidden="true"></i></div>
               <h3>Equipes e permissões</h3>
               <p>Perfis de Administrador, Gestor, Técnico e Operador.</p>
+              <div class="flow-detail" id="mais6"><div><p>Cada perfil acessa somente o que precisa, e os dados de uma empresa ficam separados dos de outra.</p></div></div>
+              <button type="button" class="more-btn" aria-expanded="false" aria-controls="mais6"><span>Saiba mais</span> <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACADEMY ============ -->
+    <section id="academy" class="section academy" aria-labelledby="t-academy">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-reveal>
+            <span class="eyebrow eyebrow-light">Academy</span>
+            <h2 id="t-academy" class="text-white">Aprender também faz parte do manejo</h2>
+            <p class="text-light-muted">A OtterSenses Academy será a área de cursos do projeto, aberta também a quem não faz parte de uma empresa cliente. Está em desenvolvimento.</p>
+            <a href="pages/academy.html" class="btn btn-accent btn-lg mt-2">Conhecer a Academy <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="row g-3">
+              <div class="col-sm-6"><div class="academy-item h-100"><i class="bi bi-droplet" aria-hidden="true"></i><div><strong>Qualidade da água</strong><span>O que cada medida indica.</span></div></div></div>
+              <div class="col-sm-6"><div class="academy-item h-100"><i class="bi bi-cpu" aria-hidden="true"></i><div><strong>Uso dos sensores</strong><span>Instalação e cuidados.</span></div></div></div>
+              <div class="col-sm-6"><div class="academy-item h-100"><i class="bi bi-bell" aria-hidden="true"></i><div><strong>Resposta a alertas</strong><span>O que conferir primeiro.</span></div></div></div>
+              <div class="col-sm-6"><div class="academy-item h-100"><i class="bi bi-laptop" aria-hidden="true"></i><div><strong>Uso da plataforma</strong><span>Painel, tarefas e relatórios.</span></div></div></div>
             </div>
           </div>
         </div>
@@ -568,30 +722,6 @@
     </section>
     </template>
 
-    <!-- Em pausa nesta proposta: mantido no projeto, sem exibição -->
-    <template data-pausado>
-    <!-- ============ ACADEMY ============ -->
-    <section id="academy" class="section academy" aria-labelledby="t-academy">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6" data-reveal>
-            <span class="eyebrow eyebrow-light">Academy</span>
-            <h2 id="t-academy" class="text-white">Título da seção</h2>
-            <p class="text-light-muted">Texto de apoio da seção.</p>
-            <a href="#contato" class="btn btn-accent mt-2">Ação</a>
-          </div>
-          <div class="col-lg-6" data-reveal>
-            <div class="row g-3">
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-play-circle" aria-hidden="true"></i> Item 1</div></div>
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-journal-check" aria-hidden="true"></i> Item 2</div></div>
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-people" aria-hidden="true"></i> Item 3</div></div>
-              <div class="col-sm-6"><div class="academy-item"><i class="bi bi-laptop" aria-hidden="true"></i> Item 4</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    </template>
   </main>
 
   <!-- ============ FOOTER ============ -->
@@ -614,7 +744,7 @@
         <div class="col-6 col-lg-2">
           <h4>Conteúdo</h4>
           <ul class="list-unstyled">
-            <li><span class="text-light-muted">Academy (em breve)</span></li>
+            <li><a href="pages/academy.html">Academy</a></li>
             <li><a href="#quem-somos">Quem somos</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="pages/documentos.html">Documentos</a></li>
