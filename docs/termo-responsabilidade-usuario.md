@@ -128,7 +128,7 @@ responsáveis pelo tratamento e informados em documentação de privacidade pró
 O usuário conserva seus direitos, inclusive de solicitar informações, acesso e correção
 de dados e exercer os demais direitos aplicáveis, observadas as condições e limitações legais.
 
-Esta área ainda não publica uma Política de Privacidade específica. Antes de eventual
+A página "Seus dados na OtterSenses" é um aviso preliminar e ainda não é uma Política de Privacidade completa. Antes de eventual
 uso operacional com dados pessoais reais, os responsáveis devem revisar e disponibilizar
 essa política, os avisos pertinentes e os canais para exercício de direitos.
 

@@ -297,7 +297,7 @@
 .team-member { margin: 0; text-align: center; }
 .team-photo {
   width: 160px; height: 160px; margin: 0 auto 1rem; border-radius: 50%; overflow: hidden;
-  display: grid; place-items: center; font-size: 4rem;
+  display: grid; place-items: center; font-size: 4rem; font-weight: 700;
   color: var(--os-teal-dark); background: rgba(20,184,166,.12); border: 3px solid rgba(20,184,166,.4);
 }
 .team-photo img { width: 100%; height: 100%; object-fit: cover; }
@@ -313,3 +313,6 @@
   .document-content li, .document-content dd { break-inside: avoid; }
   .document-content a { color: inherit; text-decoration: none; }
 }
+
+/* resumo do termo: aparece também na impressão e no PDF */
+@media print { .doc-toc.doc-summary { display: block !important; } }

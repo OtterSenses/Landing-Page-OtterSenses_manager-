@@ -5,13 +5,13 @@
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__osReady)document.documentElement.classList.remove("js")},3000)</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OtterSenses Manager</title>
-  <meta name="description" content="OtterSenses Manager — plataforma de monitoramento industrial de tanques.">
+  <title>OtterSenses — Monitoramento de viveiros para piscicultura</title>
+  <meta name="description" content="Sensores na água e plataforma web para acompanhar oxigênio, pH e temperatura dos viveiros. Projeto em desenvolvimento na UMC.">
   <meta name="theme-color" content="#0B1F2E">
 
   <!-- Open Graph -->
   <meta property="og:title" content="OtterSenses Manager">
-  <meta property="og:description" content="Plataforma de monitoramento industrial de tanques.">
+  <meta property="og:description" content="Monitoramento da água de viveiros de piscicultura.">
   <meta property="og:type" content="website">
 
   <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
@@ -66,66 +66,66 @@
       <div class="container">
         <div class="row align-items-center g-5">
           <div class="col-lg-6" data-reveal>
-            <span class="badge-pill"><i class="bi bi-broadcast" aria-hidden="true"></i> Rótulo de destaque</span>
+            <span class="badge-pill"><i class="bi bi-broadcast" aria-hidden="true"></i> Piscicultura · projeto em desenvolvimento</span>
             <h1 class="display-5 fw-bold mt-3">
-              Título principal<br>
-              <span class="text-gradient">da página.</span>
+              A água do seu viveiro,<br>
+              <span class="text-gradient">sob acompanhamento.</span>
             </h1>
-            <p class="lead text-light-muted mt-3">Texto de apoio do título principal.</p>
+            <p class="lead text-light-muted mt-3">Sensores na água e uma plataforma web para acompanhar oxigênio, pH e temperatura e agir antes que o problema vire perda.</p>
             <div class="d-flex flex-wrap gap-3 mt-4">
               <a href="#contato" class="btn btn-accent btn-lg px-4">Solicitar demonstração</a>
               <a href="#como-funciona" class="btn btn-outline-light btn-lg px-4">Ver como funciona</a>
             </div>
             <ul class="hero-checks list-unstyled d-flex flex-wrap gap-4 mt-4 mb-0">
-              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Destaque 1</li>
-              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Destaque 2</li>
-              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Destaque 3</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Sensores com ESP32</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Rede LoRaWAN</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Acesso pelo navegador</li>
             </ul>
           </div>
 
           <!-- Mock do painel (dados ilustrativos, atualizados por modules/tanks.js) -->
           <div class="col-lg-6" data-reveal>
-            <div class="dashboard-mock" role="img" aria-label="Ilustração do painel de monitoramento com três tanques">
+            <div class="dashboard-mock" role="img" aria-label="Ilustração do painel de monitoramento com o oxigênio de três viveiros">
               <div class="mock-top" aria-hidden="true">
                 <span class="dot bg-danger"></span><span class="dot bg-warning"></span><span class="dot bg-success"></span>
-                <span class="mock-title">Painel</span>
+                <span class="mock-title">Painel · Oxigênio dissolvido</span>
                 <span class="live"><span class="live-dot"></span> Simulação</span>
               </div>
               <div class="mock-body" aria-hidden="true">
                 <div class="row g-3">
                   <div class="col-4">
                     <div class="tank-card">
-                      <div class="tank"><div class="tank-fill" data-level="72"></div></div>
-                      <div class="tank-info"><strong>TQ-01</strong><span class="tank-value">72%</span></div>
+                      <div class="tank"><div class="tank-fill" data-level="62"></div></div>
+                      <div class="tank-info"><strong>V-01</strong><span class="tank-value">6,2</span></div>
                     </div>
                   </div>
                   <div class="col-4">
                     <div class="tank-card">
-                      <div class="tank"><div class="tank-fill" data-level="38"></div></div>
-                      <div class="tank-info"><strong>TQ-02</strong><span class="tank-value">38%</span></div>
+                      <div class="tank"><div class="tank-fill" data-level="51"></div></div>
+                      <div class="tank-info"><strong>V-02</strong><span class="tank-value">5,1</span></div>
                     </div>
                   </div>
                   <div class="col-4">
                     <div class="tank-card">
-                      <div class="tank"><div class="tank-fill" data-level="12"></div></div>
-                      <div class="tank-info"><strong>TQ-03</strong><span class="tank-value">12%</span></div>
+                      <div class="tank"><div class="tank-fill" data-level="34"></div></div>
+                      <div class="tank-info"><strong>V-03</strong><span class="tank-value">3,4</span></div>
                     </div>
                   </div>
                 </div>
                 <div class="mock-alert mt-3">
                   <i class="bi bi-exclamation-triangle-fill"></i>
                   <div>
-                    <strong>Alerta de exemplo</strong>
-                    <small class="d-block">Descrição do alerta</small>
+                    <strong>Oxigênio baixo no V-03 (mg/L)</strong>
+                    <small class="d-block">Verifique o viveiro e a aeração</small>
                   </div>
                 </div>
                 <div class="mock-rows mt-3">
-                  <div><i class="bi bi-wrench-adjustable"></i> Item de exemplo <span class="tag">tag</span></div>
-                  <div><i class="bi bi-kanban"></i> Item de exemplo <span class="tag tag-ok">tag</span></div>
+                  <div><i class="bi bi-wrench-adjustable"></i> Limpeza dos sensores <span class="tag">amanhã</span></div>
+                  <div><i class="bi bi-kanban"></i> Biometria do lote <span class="tag tag-ok">no prazo</span></div>
                 </div>
               </div>
             </div>
-            <p class="mock-caption">Imagem ilustrativa.</p>
+            <p class="mock-caption">Ilustração com dados simulados.</p>
           </div>
         </div>
       </div>
@@ -136,30 +136,28 @@
       <div class="container">
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">Problema</span>
-          <h2 id="t-solucao">Título da seção</h2>
-          <p>Texto de apoio da seção.</p>
+          <h2 id="t-solucao">O oxigênio pode cair quando ninguém está olhando</h2>
+          <p>Quedas de oxigênio são comuns ao amanhecer e podem causar perdas em poucas horas.</p>
         </div>
 
         <div class="row g-4 mt-2">
           <div class="col-md-6" data-reveal>
             <div class="compare-card compare-bad h-100">
-              <h3><i class="bi bi-x-circle" aria-hidden="true"></i> Antes</h3>
-              <p class="compare-number">00%<small>Indicador de exemplo</small></p>
+              <h3><i class="bi bi-x-circle" aria-hidden="true"></i> Sem monitoramento</h3>
               <ul>
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
+                <li>Medições manuais, só em alguns momentos do dia</li>
+                <li>Quedas percebidas quando os peixes já sofreram</li>
+                <li>Ração oferecida sem olhar a condição da água</li>
               </ul>
             </div>
           </div>
           <div class="col-md-6" data-reveal>
             <div class="compare-card compare-good h-100">
-              <h3><i class="bi bi-check-circle" aria-hidden="true"></i> Depois</h3>
-              <p class="compare-number">00%<small>Indicador de exemplo</small></p>
+              <h3><i class="bi bi-check-circle" aria-hidden="true"></i> Com a OtterSenses</h3>
               <ul>
-                <li>Item 1</li>
-                <li>Item 2</li>
-                <li>Item 3</li>
+                <li>Leituras enviadas pelos sensores ao painel</li>
+                <li>Alertas quando um limite configurado é atingido</li>
+                <li>Histórico para apoiar o manejo e a alimentação</li>
               </ul>
             </div>
           </div>
@@ -172,7 +170,7 @@
       <div class="container">
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">Como funciona</span>
-          <h2 id="t-como">Título da seção</h2>
+          <h2 id="t-como">Da água até a sua decisão</h2>
         </div>
 
         <div class="row g-5 align-items-center mt-0">
@@ -182,28 +180,28 @@
                 <span class="flow-num" aria-hidden="true">1</span>
                 <div class="flow-card">
                   <i class="bi bi-cpu flow-icon" aria-hidden="true"></i>
-                  <div><h3>Etapa 1</h3><p>Descrição breve.</p></div>
+                  <div><h3>Sensores no viveiro</h3><p>Medem a qualidade da água.</p></div>
                 </div>
               </li>
               <li class="flow-step">
                 <span class="flow-num" aria-hidden="true">2</span>
                 <div class="flow-card">
                   <i class="bi bi-cloud-arrow-up flow-icon" aria-hidden="true"></i>
-                  <div><h3>Etapa 2</h3><p>Descrição breve.</p></div>
+                  <div><h3>Envio por LoRaWAN</h3><p>Leituras seguem até um gateway local.</p></div>
                 </div>
               </li>
               <li class="flow-step">
                 <span class="flow-num" aria-hidden="true">3</span>
                 <div class="flow-card">
                   <i class="bi bi-display flow-icon" aria-hidden="true"></i>
-                  <div><h3>Etapa 3</h3><p>Descrição breve.</p></div>
+                  <div><h3>Painel web</h3><p>Você acompanha cada viveiro.</p></div>
                 </div>
               </li>
               <li class="flow-step">
                 <span class="flow-num" aria-hidden="true">4</span>
                 <div class="flow-card">
                   <i class="bi bi-person-gear flow-icon" aria-hidden="true"></i>
-                  <div><h3>Etapa 4</h3><p>Descrição breve.</p></div>
+                  <div><h3>Alerta e ação</h3><p>A equipe age quando algo sai do limite.</p></div>
                 </div>
               </li>
             </ol>
@@ -227,19 +225,19 @@
       <div class="container">
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">Dispositivo e recursos</span>
-          <h2 id="t-recursos">Título da seção</h2>
-          <p>Texto de apoio da seção.</p>
+          <h2 id="t-recursos">Um equipamento na água, uma plataforma na tela</h2>
+          <p>Conheça o protótipo do dispositivo e os módulos previstos para a plataforma.</p>
         </div>
 
         <div class="row align-items-center g-5 mt-0 mb-5">
           <div class="col-lg-5" data-reveal>
             <h3>Dispositivo</h3>
-            <p>Texto de apoio da seção.</p>
+            <p>Protótipo pensado para ficar no viveiro, com alimentação por energia solar.</p>
             <ul class="list-unstyled contact-points mt-4">
-              <li><i class="bi bi-droplet-half" aria-hidden="true"></i> Característica 1</li>
-              <li><i class="bi bi-reception-4" aria-hidden="true"></i> Característica 2</li>
-              <li><i class="bi bi-lightning-charge" aria-hidden="true"></i> Característica 3</li>
-              <li><i class="bi bi-display" aria-hidden="true"></i> Característica 4</li>
+              <li><i class="bi bi-droplet-half" aria-hidden="true"></i> Oxigênio dissolvido, pH e temperatura</li>
+              <li><i class="bi bi-reception-4" aria-hidden="true"></i> Antena de longo alcance (LoRaWAN)</li>
+              <li><i class="bi bi-lightning-charge" aria-hidden="true"></i> Acionamento de aerador (em desenvolvimento)</li>
+              <li><i class="bi bi-display" aria-hidden="true"></i> Caixa estanque, display e painel solar</li>
             </ul>
           </div>
           <div class="col-lg-7" data-reveal>
@@ -258,43 +256,43 @@
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
               <div class="feature-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></div>
-              <h3>Recurso 1</h3>
-              <p>Descrição breve.</p>
+              <h3>Qualidade da água</h3>
+              <p>Leituras dos sensores organizadas por viveiro.</p>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
               <div class="feature-icon"><i class="bi bi-bell" aria-hidden="true"></i></div>
-              <h3>Recurso 2</h3>
-              <p>Descrição breve.</p>
+              <h3>Central de alertas</h3>
+              <p>Avisos quando um limite configurado é atingido, com histórico.</p>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
               <div class="feature-icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
-              <h3>Recurso 3</h3>
-              <p>Descrição breve.</p>
+              <h3>Manutenções</h3>
+              <p>Cuidados com sensores e equipamentos, com agenda e registro.</p>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
               <div class="feature-icon"><i class="bi bi-kanban" aria-hidden="true"></i></div>
-              <h3>Recurso 4</h3>
-              <p>Descrição breve.</p>
+              <h3>Quadro de tarefas</h3>
+              <p>Kanban para distribuir e acompanhar o trabalho da equipe.</p>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
               <div class="feature-icon"><i class="bi bi-folder2-open" aria-hidden="true"></i></div>
-              <h3>Recurso 5</h3>
-              <p>Descrição breve.</p>
+              <h3>Documentos e relatórios</h3>
+              <p>Arquivos e visão consolidada para apoiar a gestão.</p>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="feature-card">
               <div class="feature-icon"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
-              <h3>Recurso 6</h3>
-              <p>Descrição breve.</p>
+              <h3>Equipes e permissões</h3>
+              <p>Perfis de Administrador, Gestor, Técnico e Operador.</p>
             </div>
           </div>
         </div>
@@ -306,50 +304,50 @@
       <div class="container">
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">Planos</span>
-          <h2 id="t-planos">Título da seção</h2>
-          <p>Texto de apoio da seção.</p>
+          <h2 id="t-planos">Planos em definição</h2>
+          <p>Esta é a proposta inicial. Módulos e valores ainda serão confirmados.</p>
         </div>
 
         <div class="row g-4 mt-2 justify-content-center">
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="plan-card h-100">
-              <h3>Plano 1</h3>
-              <p class="plan-desc">Descrição breve.</p>
-              <div class="plan-price">Valor</div>
+              <h3>Essencial</h3>
+              <p class="plan-desc">Para começar a acompanhar os primeiros viveiros.</p>
+              <div class="plan-price">Sob consulta</div>
               <ul>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Monitoramento de viveiros</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Central de alertas</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Usuários e permissões</li>
               </ul>
-              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Plano 1">Quero este plano</a>
+              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Essencial">Quero este plano</a>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="plan-card plan-featured h-100">
-              <span class="plan-badge">Destaque</span>
-              <h3>Plano 2</h3>
-              <p class="plan-desc">Descrição breve.</p>
-              <div class="plan-price">Valor</div>
+              <span class="plan-badge">Para equipes</span>
+              <h3>Profissional</h3>
+              <p class="plan-desc">Para fazendas com equipe de manejo.</p>
+              <div class="plan-price">Sob consulta</div>
               <ul>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Tudo do Essencial</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Manutenções e tarefas</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Documentos</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Relatórios</li>
               </ul>
-              <a href="#contato" class="btn btn-accent w-100 mt-auto" data-plan="Plano 2">Quero este plano</a>
+              <a href="#contato" class="btn btn-accent w-100 mt-auto" data-plan="Profissional">Quero este plano</a>
             </div>
           </div>
           <div class="col-md-6 col-lg-4" data-reveal>
             <div class="plan-card h-100">
-              <h3>Plano 3</h3>
-              <p class="plan-desc">Descrição breve.</p>
-              <div class="plan-price">Valor</div>
+              <h3>Empresarial</h3>
+              <p class="plan-desc">Para várias unidades e centros de pesquisa.</p>
+              <div class="plan-price">Sob consulta</div>
               <ul>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
-                <li><i class="bi bi-check2" aria-hidden="true"></i> Item incluído</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Tudo do Profissional</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Várias unidades</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Academy para a equipe</li>
               </ul>
-              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Plano 3">Quero este plano</a>
+              <a href="#contato" class="btn btn-outline-primary w-100 mt-auto" data-plan="Empresarial">Quero este plano</a>
             </div>
           </div>
         </div>
@@ -363,47 +361,47 @@
           <span class="eyebrow">Quem somos</span>
           <h2 id="t-quem">Quem desenvolve o OtterSenses</h2>
           <p>Somos os desenvolvedores do OtterSenses Manager, um projeto da UMC realizado em conjunto
-            com o laboratório.</p>
+            com o laboratório. Criamos a plataforma para apoiar quem cuida da produção de peixes.</p>
         </div>
 
         <div class="row g-4 mt-2 justify-content-center">
           <div class="col-sm-6 col-lg-3" data-reveal>
             <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
             <figure class="team-member">
-              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <div class="team-photo" aria-hidden="true"><i class="bi bi-person"></i></div>
               <figcaption>
                 <strong>A definir</strong>
-                <span>Função: a definir</span>
+                <span>Função a definir</span>
               </figcaption>
             </figure>
           </div>
           <div class="col-sm-6 col-lg-3" data-reveal>
             <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
             <figure class="team-member">
-              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <div class="team-photo" aria-hidden="true"><i class="bi bi-person"></i></div>
               <figcaption>
                 <strong>A definir</strong>
-                <span>Função: a definir</span>
+                <span>Função a definir</span>
               </figcaption>
             </figure>
           </div>
           <div class="col-sm-6 col-lg-3" data-reveal>
             <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
             <figure class="team-member">
-              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <div class="team-photo" aria-hidden="true"><i class="bi bi-person"></i></div>
               <figcaption>
                 <strong>A definir</strong>
-                <span>Função: a definir</span>
+                <span>Função a definir</span>
               </figcaption>
             </figure>
           </div>
           <div class="col-sm-6 col-lg-3" data-reveal>
             <!-- Foto: troque o ícone por uma tag img (arquivo em assets/img/equipe/, com alt "Foto de Nome") -->
             <figure class="team-member">
-              <div class="team-photo"><i class="bi bi-person" aria-hidden="true"></i></div>
+              <div class="team-photo" aria-hidden="true"><i class="bi bi-person"></i></div>
               <figcaption>
                 <strong>A definir</strong>
-                <span>Função: a definir</span>
+                <span>Função a definir</span>
               </figcaption>
             </figure>
           </div>
@@ -416,40 +414,40 @@
       <div class="container narrow">
         <div class="section-head text-center" data-reveal>
           <span class="eyebrow">FAQ</span>
-          <h2 id="t-faq">Título da seção</h2>
+          <h2 id="t-faq">Perguntas frequentes</h2>
         </div>
 
         <div class="accordion faq mt-2" id="faqAccordion" data-reveal>
           <div class="accordion-item">
             <h3 class="accordion-header">
-              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">Pergunta 1</button>
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">A OtterSenses já está disponível?</button>
             </h3>
             <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">Resposta.</div>
+              <div class="accordion-body">Ainda não. O projeto está em desenvolvimento, e o vídeo apresenta o Programa de Fazendas Piloto Fundadoras, com lote piloto previsto para 2027.</div>
             </div>
           </div>
           <div class="accordion-item">
             <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Pergunta 2</button>
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Preciso de internet dentro do viveiro?</button>
             </h3>
             <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">Resposta.</div>
+              <div class="accordion-body">Os sensores enviam as leituras por LoRaWAN até um gateway local, que faz a ligação com a plataforma.</div>
             </div>
           </div>
           <div class="accordion-item">
             <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Pergunta 3</button>
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Como serei avisado de um problema?</button>
             </h3>
             <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">Resposta.</div>
+              <div class="accordion-body">Pela central de alertas da plataforma. O aviso por WhatsApp, mostrado no vídeo, está previsto para o produto.</div>
             </div>
           </div>
           <div class="accordion-item">
             <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Pergunta 4</button>
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">O aerador liga sozinho?</button>
             </h3>
             <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">Resposta.</div>
+              <div class="accordion-body">O acionamento automático está em desenvolvimento. Ele não substitui o acompanhamento e os procedimentos da fazenda.</div>
             </div>
           </div>
         </div>
@@ -462,12 +460,12 @@
         <div class="row g-5 align-items-center">
           <div class="col-lg-5" data-reveal>
             <span class="eyebrow">Contato</span>
-            <h2 id="t-contato">Título da seção</h2>
-            <p>Texto de apoio da seção.</p>
+            <h2 id="t-contato">Quer participar do piloto?</h2>
+            <p>Conte um pouco sobre a sua produção. Escolha também o plano que mais combina com ela.</p>
             <ul class="list-unstyled contact-points mt-4">
-              <li><i class="bi bi-calendar-check" aria-hidden="true"></i> Item 1</li>
-              <li><i class="bi bi-diagram-3" aria-hidden="true"></i> Item 2</li>
-              <li><i class="bi bi-chat-dots" aria-hidden="true"></i> Item 3</li>
+              <li><i class="bi bi-calendar-check" aria-hidden="true"></i> Programa de Fazendas Piloto Fundadoras</li>
+              <li><i class="bi bi-diagram-3" aria-hidden="true"></i> Lote piloto previsto para 2027</li>
+              <li><i class="bi bi-chat-dots" aria-hidden="true"></i> Ajude a definir o produto</li>
             </ul>
           </div>
           <div class="col-lg-7" data-reveal>
@@ -487,7 +485,7 @@
                   <div class="invalid-feedback">Informe um e-mail válido ou um telefone com DDD.</div>
                 </div>
                 <div class="col-md-5">
-                  <label for="tanques" class="form-label">Nº de tanques *</label>
+                  <label for="tanques" class="form-label">Nº de viveiros ou tanques *</label>
                   <select class="form-select" id="tanques" name="tanques" required>
                     <option value="" selected disabled>Selecione</option>
                     <option>Até 5</option>
@@ -602,7 +600,7 @@
       <div class="row g-4">
         <div class="col-lg-4">
           <a class="footer-logo d-inline-block mb-3" href="#inicio">
-            <img src="assets/img/ottersenses-logo.jpg" alt="OtterSenses — Inteligência Ambiental" width="512" height="288" loading="lazy">
+            <img src="assets/img/logo-rodape.jpg" alt="OtterSenses — Inteligência Ambiental" width="234" height="190" loading="lazy">
           </a>
         </div>
         <div class="col-6 col-lg-2 offset-lg-2">

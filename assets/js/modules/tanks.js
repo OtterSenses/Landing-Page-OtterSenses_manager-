@@ -1,5 +1,6 @@
-/** Mock do painel: níveis dos tanques com pequenas variações simuladas (dados ilustrativos). */
-const WARN_LEVEL = 20;
+/** Mock do painel: oxigênio dos viveiros com pequenas variações simuladas (dados ilustrativos).
+ *  data-level é a altura da barra (0–100); o valor exibido é level / 10, em mg/L. */
+const WARN_LEVEL = 40;
 const TICK_MS = 2500;
 
 export function initTanks() {
@@ -11,7 +12,7 @@ export function initTanks() {
     fill.style.height = `${level}%`;
     card.classList.toggle("warn", level < WARN_LEVEL);
     const value = card.querySelector(".tank-value");
-    if (value) value.textContent = `${Math.round(level)}%`;
+    if (value) value.textContent = (level / 10).toFixed(1).replace(".", ",");
   };
 
   requestAnimationFrame(() => fills.forEach((fill) => setLevel(fill, Number(fill.dataset.level))));
